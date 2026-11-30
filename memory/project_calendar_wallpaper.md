@@ -27,3 +27,11 @@ metadata:
 - 11/25 메신저 전체 보관(사용자 지시: 목적별 검색 말고 매일 전체를 긁어 보관 후 필요한 정보 추출): scripts/calendar_wallpaper/messenger_archive.py → data/messenger_archive/YYYY-MM-DD.jsonl(이 PC만, 외부 업로드 X, scripts 폴더는 git 아님). read_messenger가 지난 보관일(state.json last_day)부터 전체 대화방(최대 300)·방마다 위로 스크롤해 전부 읽고 text 4000자·mentions 저장, 요약용 messenger_recent.json은 최근 창 40개/방 유지. team_load: 메신저 수(2일)+requests_to(이름+님/멘션 + '진행 바랍니다·부탁·검토 요청…' 7일) 가중 2.0, member_sources에 '메신저 요청'·'메신저 본인 업무' 줄. 사적 대화는 보관만, 표시·요약 X. -I 실행이라 sys.path.insert(HERE) 필요
 - 팀원별 단서(member_sources): 완료 안 된 Jira·보낸 메일 제목 7일·회의 초대 14일 → 오종하님(팀장)처럼 주간보고 블록 없는 사람도 3칸 채움
 - 11/26: 담당 제품을 표(구분·제품·다음 단계·그다음 단계·현재 상태, 줄무늬)로, 팀 일정 팀원당 5줄(프롬프트 최대 5개). 백업 make_wallpaper.py.bak_20261126_table, morning_routine.py.bak_20261126_team5
+
+## 2026-11-30 팀 일정 = 주간보고 표 기준 + 캘린더 API 휴가
+- 주간보고: Docs API(includeTabsContent)로 탭별 큰 표(제품|내용|담당자) 행 단위 블록 `### [탭 / 제품 / 담당: …]`, 안쪽 일정 표는 '| 칸 |' 행 유지(weekly_report_blocks·_doc_render). 실패 시 예전 평문 export. '보류' 탭 제외
+- 프롬프트: 주간보고 1순위(제품·IoT 일정 표 미래 단계, '→' 뒤 새 값, (예정)·(진행 중) 항목), 'IoT기획팀 주간회의' 등 정기 회의 제외, 휴가 표기는 연차·오전반차·오후반차 등 캘린더 종류 그대로
+- 휴가: 캘린더 읽기 전용 토큰 ~/.gmail-mcp/calendar-token.json(calendar_oauth.py로 발급, GCP Calendar API 사용 설정 11/30) → read_leaves_api(보이는 캘린더 14개 전체, 이름+휴가 낱말, 여러 날 펼침). 실패 시 read_leaves_web(Edge 화면) 대체
+- 백업 morning_routine.py.bak_20261130_weekly_leave, make_wallpaper.py.bak_20261130
+- (11/30) 팀 휴가 캘린더 봇(bot-hub/bots/team-leave) = **메신저 상태값으로 판단**(사용자 지시). 1순위 _check_api: 메신저 프로필 ~/.playwright-works-profile + intimacy/works_login 자동 로그인으로 주소록 팀원 상태 읽기 → calendar-token.json(readonly+events)으로 'IoT기획팀' 캘린더에 종일 일정 등록(중복 확인은 API). 실패 시 예전 전용 프로필 방식. statuses에 연차·반차·오전/오후반차·반반차·병가 추가. 백업 team_leave.py.bak_20261130_messenger, config.json.bak_20261130. 자동 실행 예약 WorkBotTeamLeave는 이 PC에 없음(미등록)
+- (11/30) WorkBotTeamLeave 예약 등록(평일 08:40·10:00·13:30, pythonw auto.py) 후 1회 실행 정상(대상 0명). 새로 등록하면 auto.notify → 윈도우 알림 + 내 메일(~/.config/claude-daily/gmail.json) '[IoT업무봇] 팀 휴가 캘린더 등록 N건' (사용자 요청). 메신저 프로필 잠김 시 1분 간격 5회 재시도(10:00 월페이퍼 갱신과 겹침 대비)
