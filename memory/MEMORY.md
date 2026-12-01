@@ -40,7 +40,7 @@
 - [앱 데모 v2 (5종 완전 분화)](project_app_examples_v2.md) — 톤·디자인·기능 전부 다르게 재설계한 로컬 프로토타입 (projects/app-examples-v2, 2026-10-07)
 - [Statusline 공식 rate_limits](reference_statusline_rate_limits.md) — statusline stdin의 5h/주간 공식 사용률·리셋시각, 시작화면은 캐시로 공유 (2026-10-08)
 - [PC 반납 백업](project_pc_backup.md) — Drive PC백업 zip 2개 검증·bot-hub push·archive push·이사키트 11/05 재생성(claude-daily-summary 포함) 최종 점검 (2026-11-05)
-- [팀원 명단](user_team_members.md) — 최린아·오가현·오종하·김태현·김보라·최유나·원창연님 (같은 팀, 2026-10-08)
+- [팀원 명단](user_team_members.md) — "우리 팀" = IoT기획팀 전체(12/01 정정), 위키 [IoT기획팀] 꼬리표로 조회
 - [중국 ODM 판단 기준](feedback_china_odm_source.md) — KING CARE는 중국 매트리스 기획서(Figma 99_중국 ODM)만 기준, 국내 기획서 비교 금지
 - [숫자 전체 표기 선호](feedback_full_numbers.md) — 토큰 수치는 약어(12.1M) 대신 전체 값(12,147,244)으로
 - [시트 병합 셀 확인](feedback_sheet_merged_cells.md) — 소모품 정의서 빈칸은 병합일 수 있음, include_grid_data로 merges 확인
@@ -66,6 +66,7 @@
 - [로그인 창은 화면 가운데](feedback_login_window_center.md) — Playwright/Edge 로그인 창은 주 모니터 가운데 1200×860, 측면 X
 - [다국어번역 정산 작업](project_translation_settlement.md) — 번역 정산 공식 명칭, NECOA 외 전체 서비스 포함·월말, 업무봇 t38 (2026-11-11)
 - [매뉴얼 앱 다운로드 QR·URL 문서](reference_manual_qr_url_doc.md) — CW_IoCare_IoT서비스 소개페이지 URL정의서 v3.2 (1ljbt1jQ…), 'URL QR코드 리스트' 탭
+- [IMS 2.0 운영 체크 위치](reference_ims_iocare2_setting.md) — IoCareApp 관리>제품 관리>기준 정보>행 수정(연필)에서 'IoCare 앱 2.0 운영' 체크, 좌욕스파 비데 3건 개발계 완료 (2026-12-01)
 - [IMS 호출 주의](feedback_ims_caution.md) — 11/10 IMS 서버 에러 연락으로 중단, 재허락 전 IMS 접근 금지·전수조회 금지
 - [RMCM02 알림 이동 화면](project_rmcm02_landing.md) — 알림 탭 랜딩 담당 최한나님, 리포트 1뎁스·수면센서 배너 일일 선택 (2026-11-13)
 - [다음 주 할 일 (11/16~)](project_pending_next_week_20261116.md) — 비데 계정별 리포트는 11/16 홍민재님 확인으로 해결(mbrSeq별), RMCM02 후속 남음, 다음 주 첫 대화에서 상기 (11/13 보류)
@@ -79,3 +80,4 @@
 - [제품등록 정리안 페이지](project_reg_cleanup_page.md) — 제품등록 Figma 파일 내 새 페이지 29700:3, 정리안·연결방식별·제품별 화면 플로우 (2026-11-24)
 - [QA 버전 표기 규칙](feedback_qa_version_notation.md) — 일정표 QA·운영배포 칸 'YY.M'은 날짜 아닌 앱 QA 버전(27.2=27년 2월 QA)
 - [시트 취소선 = 제외 모델](feedback_sheet_strikethrough_removed.md) — 기획 시트에서 취소선+회색 행은 취소·제외 모델, 값만 말고 서식도 조회 (2026-11-25)
+- [Playwright MCP 설치](project_playwright_mcp.md) — Node v26.14.0 + playwright MCP user 범위 등록 (2026-12-01), IMS는 재허락 전 사용 금지
