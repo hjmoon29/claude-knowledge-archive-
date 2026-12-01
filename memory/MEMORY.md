@@ -53,7 +53,7 @@
 - [Ziggle 마우스 지글러](project_ziggle.md) — 트레이 On/Off 화면보호기 방지, PowerShell+vbs(exe는 보안 삭제), 바탕화면 ziggle.lnk (2026-11-05)
 - [IoT기능정의서 = CW_IoCare_제품_기능정의서](reference_iot_func_def.md) — 팀 내 호칭, 최신 v2.92_20261124 구글시트 1w15PUJ…, 버전 자주 바뀜 (2026-11-09)
 - [2027 IoCare 1.0 이관 계획](project_iocare1_wp_migration.md) — 내 담당=정수기 IoT 9·비데 3(BAS37-A/B·38-A, Wi-Fi&BLE 정책 이관) 12건, 리퍼브·청정기 제외, NFC 47건 이관 제외 확정(11/27), 위키 405837425 「IoCare 1.0 제품 (정수기,비데) IoCare+ 이관 계획 초안 (261127)」 v0.4(26/12 중순 착수·상반기 완료, QA v27.3~v27.5, 기획 공수 축소)
-- [좌욕스파비데 사용량 리포트(제품제어)](project_spa_bidet_usage_report.md) — 공식 표기 '좌욕스파 비데', 11/12 기능정의서 v2.78 +1분 행 추가, 리포트 화면 X·제품제어만, Figma 섹션 22126:702 v4(축약 펼침·논점 패널 11/10), 엑셀 4셀 반영 완료, 개발·기획 답변 대기
+- [좌욕스파비데 사용량 리포트(제품제어)](project_spa_bidet_usage_report.md) — 12/01 앱 설계 방향 정의 위키 426509921 생성, 공식 표기 '좌욕스파 비데', 11/12 기능정의서 v2.78 +1분 행 추가, 리포트 화면 X·제품제어만, Figma 섹션 22126:702 v4(축약 펼침·논점 패널 11/10), 엑셀 4셀 반영 완료, 개발·기획 답변 대기
 - [말련향 정수기 Jira 2810 정비](project_malaysia_wp_jira.md) — 하위문서 22건 담당 문효준, 알림·루틴·소모품은 대만 아이콘 프로 열 작성 후 복제 (2026-11-10)
 - [본사 IoT 업무 주관부서·담당자 (말련향, Drive 구글문서)](project_malaysia_rnr_doc.md) — Drive 구글 문서(19DqANPl…)가 원본, Docs API로 수정, 일정은 Jira 하위작업 기한별 (2026-11-23)
 - [말련향 ERP 담당자 문의 (정태승님)](project_malaysia_erp_inquiry.md) — 며칠 내 메신저/메일 문의 예정, 질문 5개·초안 Documents 저장 (2026-11-17 미발송)
@@ -61,6 +61,7 @@
 - [기능정의서 옵션 줄바꿈 규칙](feedback_func_def_option_format.md) — 옵션값·옵션명은 값마다 줄바꿈(사내 규칙), 신규·미정의 값은 빨간 '미정'
 - [POP코드 = 자재코드 36진수](reference_pop_code_base36.md) — 문서 조회 대신 36진수 5자리 변환으로 계산 (114346→02G8A)
 - [캘린더 월페이퍼 자동 갱신](project_calendar_wallpaper.md) — 달력 4개월·제품 2열·팀 일정 8명(11/25), PC 시작 시 IoTWorkBot_Startup(08:15 Morning은 비활성) + IoTWorkBot_Wallpaper 평일 10·12·14·16시 수시 갱신,: 메신저·내 할 일·제품별 진행상황 갱신 후 월페이퍼 생성·적용 (2026-11-11)
+- [일정 취합 시 메신저 포함](feedback_schedule_sources.md) — 위키·메일 + 네이버웍스 대화 필수 확인, 출처 병기
 - [메신저 사적 대화 제외](feedback_messenger_private.md) — 메신저 요약·표시엔 업무 내용만, 사적 대화는 절대 X (애매하면 제외)
 - [로그인 창은 화면 가운데](feedback_login_window_center.md) — Playwright/Edge 로그인 창은 주 모니터 가운데 1200×860, 측면 X
 - [다국어번역 정산 작업](project_translation_settlement.md) — 번역 정산 공식 명칭, NECOA 외 전체 서비스 포함·월말, 업무봇 t38 (2026-11-11)
