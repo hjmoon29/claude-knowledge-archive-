@@ -74,3 +74,4 @@ modified: 2026-12-02T23:20:27.077Z
 - 12/01 16:22: 12/01 usage·account 재업로드(67,057,054 토큰, DB v2[10:00 값]→v3), Drive·db_cache 갱신 (12/01 Mac 문서도 있음)
 - 12/02 08:10: 12/01(전일 최종, 72,015,577 토큰, v3→v4)·12/02 usage·account 업로드, db_cache·Drive 갱신
 - 12/03 08:20: 12/02(전일 최종, 26,117,285→29,429,605 토큰, v2→v3)·12/03 usage·account 업로드(12/02 account는 DB와 동일해 유지), db_cache·Drive 갱신
+- 12/04 08:15: 12/03은 DB에 이미 최종값(25,860,013 토큰, 16:30 export, v2)으로 올라가 있어 유지, 12/04 usage·account 신규 업로드(v1), db_cache·Drive 갱신

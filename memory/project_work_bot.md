@@ -5,7 +5,7 @@ metadata:
   node_type: memory
   type: project
   originSessionId: 2901365a-934a-4b84-9da5-7527e2f9182c
-  modified: 2026-11-05T06:25:30.718Z
+  modified: 2026-12-03T23:46:48.560Z
 ---
 
 업무 봇 = 2026-10-20 '봇 허브'에서 개명. 저장소 GitHub hjmoon29/jira, 각 PC `~/Downloads/bot-hub`, 실행 `업무봇 실행.bat/.command`, 동기화 봇으로 Mac·Windows 공유.
@@ -115,6 +115,7 @@ metadata:
 - 네이버웍스 주소록 팀 화면(config orgunit_url …/orgunit/220000000766134, `span.text strong` = '이름 님[IoT기획팀/팀원(경조휴가)]')에서 상태 파싱(긴 상태 우선, 공백 무시) → 구글 캘린더 'IoT기획팀'에 오늘 종일 일정 '{name} {status}' (eventedit URL + 캘린더 선택 드롭다운 UI)
 - 중복 방지: runs/team-leave/state.json (날짜·이름·상태) + 등록 전 일 보기에서 이름+상태 든 일정 있으면 건너뜀(사용자 요청)
 - 프로필 ~/.playwright-teamleave-profile 하나에 웍스·구글 로그인(로그인 탭, 10분 대기). 자동: 작업 스케줄러 WorkBotTeamLeave 평일 08:40·10:00·13:30 → auto.py (설정 탭에서 켬, 아직 미등록)
+- 12/04 중복 검사 완화: 이름+메신저 상태 글자 일치 → 이름 + 휴가 단어(LEAVE_WORDS 휴가·반차·연차·병가·휴무·경조 등, config leave_words로 추가) 중 하나면 '이미 있음'. 원인: 캘린더 '오가현 오후 반차'(직접 입력)를 메신저 '휴가(오후)'와 달라 못 알아보고 중복 등록. 백업 team_leave.py.bak_20261204_dup
 - 11/04 첫 로그인 창 시간 초과(사용자 미로그인) → 캘린더 선택 UI(_calendar_pick)·일정 감지(day_events) 미검증. 미커밋
 
 ## 2026-11-04: GitHub 2차 푸시
