@@ -1,9 +1,9 @@
 ﻿# Memory Index
 
-- [IoCare+ Figma 프로젝트 구조](project_iocare_figma.md) — IoCare+(62파일)+중국ODM(2파일) 전체 (2026-09-21 재학습, 최근 1주일 9개·9/7 이후 15개 변경)
+- [IoCare+ Figma 프로젝트 구조](project_iocare_figma.md) — IoCare+(62파일)+중국ODM(2파일) 전체 (09-21 전체학습, 12-04 변경분 갱신: 25개 수정·버전 최신화, 토큰 projects:read 없음→신규 파일 감지 불가)
 - [IoCare+ 앱 디바이스 스펙](figma_app_device_specs.md) — AOS 9.0+·iOS 15+ 최소사양, 태블릿 미지원(폰 전용 UI), 세션 토큰 정책
-- [Figma 파일별 페이지 ID 전체 목록](figma_page_ids.md) — 64개 파일 메인페이지 ID·추가페이지 맵 (2026-09-21 최신화, 변경 15개 파일 페이지ID 재조회 완료)
-- [IoCare+ Figma 주요 화면 섹션 구조](figma_screen_sections.md) — 14개 파일 페이지별 실제 프레임/섹션 (2026-09-21 심층 재학습 완료: 장소설정 v1.07·제품등록 v1.21·청정기 v1.21·매트리스·리포트매트리스 v1.11·음식물처리기 v1.11·메뉴설정 v1.09 등)
+- [Figma 파일별 페이지 ID 전체 목록](figma_page_ids.md) — 64개 파일 메인페이지 ID·추가페이지 맵 (09-21 최신화, 12-04 변경 25개 파일 페이지ID 하단 표로 재조회)
+- [IoCare+ Figma 주요 화면 섹션 구조](figma_screen_sections.md) — 14개 파일 페이지별 실제 프레임/섹션 (09-21 심층 학습, 12-04 변경분 신규 섹션 추가: 비데 v1.16 좌욕스파·공통 v1.33·정수기 v1.39·로봇청소기·청정기 2.0이관·루틴 v2.00 등)
 - [Gmail MCP 디버깅 작업](project_gmail_mcp_debug.md) — Gmail MCP 서버 정상화 확인 완료 (2026-05-29)
 - [제품군별 이메일 분류 (매트리스/비데/모션베드)](project_email_product_summary.md) — IoCare+ 3개 제품군 기획·버그·Figma 이메일 요약 (2026-04~05)
 - [IoCare+ 장소설정 기획서 v1.05](project_iocare_loc_planning.md) — LOC 장소설정 19개 섹션 전체 정책 (장소선택/추가/관리/멤버초대/QR/제품관리 등)
@@ -13,7 +13,7 @@
 - [Figma 매일 학습 선호](feedback_figma_learning.md) — 거의 매일 Figma 전체 파일 재학습·버전 최신화 요청 (자동화 대신 대화 시작 시 제안)
 - [Confluence wiki 업데이트 워크플로우](project_wiki_workflow.md) — wiki.coway.com 사내 Confluence curl+PowerShell REST API 방식 (Rovo MCP 미지원)
 - [IoT IMS (IoCare 통합관리시스템)](reference_iot_ims.md) — 사내 어드민(ims.iot.coway.com), IoCare/NECOA 2종, 플랫폼·공지·다국어·소모품 관리, IoT플랫폼개발팀 총괄
-- [CWIOTSVC Wiki 전체 구조 맵](project_wiki_cwiotsvc_structure.md) — IoT 서비스 스페이스 구조·36개 제품·23개 서비스고도화·주요 논의 페이지ID (2026-09-21 재학습, 최근 1주일 17건 변경·신규 프로젝트 3개[대만정수기·더블케어비데·벽걸이에어컨]·프리박스 펫 킥오프)
+- [CWIOTSVC Wiki 전체 구조 맵](project_wiki_cwiotsvc_structure.md) — IoT 서비스 스페이스 구조·36개 제품·23개 서비스고도화·주요 논의 페이지ID (09-21 전체학습, 12-04 변경분 갱신: 페이지 109건·신규 프로젝트[아이콘 아이스 원가절감·대만향 비데2종·매스 제습청정기·HALO S·태국향·말련향·식기세척기·뉴마이티S])
 - [IoCare+ 지식베이스 챗봇 개발](project_iocare_chatbot.md) — RAG 챗봇 개발 현황, 임베딩 저장 미완료(Voyage AI rate limit), 다음 단계 정리 (2026-08-03)
 - [LEGACT 수면 센서 민감정보 동의/미동의 협의](project_legact_consent.md) — 미동의→재동의 복귀 이슈·4가지 해결안·개인정보 수집 관점 검토 (2026-08-04, 논의 진행 중)
 - [스마트 매트리스 슬립싱크 & 파이어쉴드 슬립싱크 기획](project_slipsync_fireshield.md) — 두 신규 매트리스 제품 IoCare+ 앱 적용 기획 (제어유무·센서정책·등록플로우, 2026-08-28)
@@ -55,7 +55,7 @@
 - [2027 IoCare 1.0 이관 계획](project_iocare1_wp_migration.md) — 내 담당=정수기 IoT 9·비데 5(BAS37-A/B·38-A/B·BAS37-B 리퍼브, Wi-Fi&BLE 정책 이관) 14건, 청정기 제외, NFC 47건 이관 제외 확정(11/27), 위키 405837425 「IoCare 1.0 제품 (정수기,비데) IoCare+ 이관 계획 초안 (261127)」 v0.8 정리본(12/03, 14건·안A·B 2안·통합테스트 미진행·종료 공지·1.0 등록 차단 방안), 26/12 중순 착수·상반기 완료, QA v27.3~v27.5
 - [좌욕스파비데 사용량 리포트(제품제어)](project_spa_bidet_usage_report.md) — 12/01 앱 설계 방향 정의 위키 426509921 생성, 공식 표기 '좌욕스파 비데', 11/12 기능정의서 v2.78 +1분 행 추가, 리포트 화면 X·제품제어만, Figma 섹션 22126:702 v4(축약 펼침·논점 패널 11/10), 엑셀 4셀 반영 완료, 개발·기획 답변 대기
 - [말련향 정수기 Jira 2810 정비](project_malaysia_wp_jira.md) — 하위문서 22건 담당 문효준, 알림·루틴·소모품은 대만 아이콘 프로 열 작성 후 복제 (2026-11-10)
-- [본사 IoT 업무 주관부서·담당자 (말련향, Drive 구글문서)](project_malaysia_rnr_doc.md) — Drive 구글 문서(19DqANPl…)가 원본, Docs API로 수정, 일정은 Jira 하위작업 기한별 (2026-11-23)
+- [본사 IoT 업무 주관부서·담당자 (말련향, Drive 구글문서)](project_malaysia_rnr_doc.md) — Drive 구글 문서(19DqANPl…)가 원본, Docs API로 수정, 12/04 _261204 법인 메일 발송 준비(참조 IoT개발실 11명)
 - [말련향 ERP 담당자 문의 (정태승님)](project_malaysia_erp_inquiry.md) — 며칠 내 메신저/메일 문의 예정, 질문 5개·초안 Documents 저장 (2026-11-17 미발송)
 - [정의서 수정 시 백업·버전·이력](feedback_doc_version_backup.md) — 백업 폴더 복제→파일명 버전/일자→문서이력 기재 필수
 - [기능정의서 옵션 줄바꿈 규칙](feedback_func_def_option_format.md) — 옵션값·옵션명은 값마다 줄바꿈(사내 규칙), 신규·미정의 값은 빨간 '미정'
@@ -81,3 +81,4 @@
 - [QA 버전 표기 규칙](feedback_qa_version_notation.md) — 일정표 QA·운영배포 칸 'YY.M'은 날짜 아닌 앱 QA 버전(27.2=27년 2월 QA)
 - [시트 취소선 = 제외 모델](feedback_sheet_strikethrough_removed.md) — 기획 시트에서 취소선+회색 행은 취소·제외 모델, 값만 말고 서식도 조회 (2026-11-25)
 - [Playwright MCP 설치](project_playwright_mcp.md) — Node v26.14.0 + playwright MCP user 범위 등록 (2026-12-01), IMS는 재허락 전 사용 금지
+- [IoT SDK·Tuya SDK 위키 위치](reference_iot_sdk.md) — 자사 SDK 스페이스 CWIOTDSK(2024 정체), Tuya 구조 248718079, 프로토콜 표준화 405833376, SDK 문서 MCP 인증 필요 (2026-12-04)
