@@ -82,3 +82,5 @@
 - [시트 취소선 = 제외 모델](feedback_sheet_strikethrough_removed.md) — 기획 시트에서 취소선+회색 행은 취소·제외 모델, 값만 말고 서식도 조회 (2026-11-25)
 - [Playwright MCP 설치](project_playwright_mcp.md) — Node v26.14.0 + playwright MCP user 범위 등록 (2026-12-01), IMS는 재허락 전 사용 금지
 - [IoT SDK·Tuya SDK 위키 위치](reference_iot_sdk.md) — 자사 SDK 스페이스 CWIOTDSK(2024 정체), Tuya 구조 248718079, 프로토콜 표준화 405833376, SDK 문서 MCP 인증 필요 (2026-12-04)
+- [대만향 비데 타임존 정책](project_taiwan_bidet_timezone.md) — BLE 비데 Asia/Seoul 고정 → 대만 1시간 오차, Jira 3340·3341 팀 내 검토 코멘트(12/07), 타팀 전달은 확정 후
+- [메일 초안·발송 구분](feedback_mail_draft_vs_sent.md) — 본인 From 메일도 초안일 수 있음, in:sent로 확인 후 '회신 완료' 표기 (12/08 오류)
