@@ -3,7 +3,7 @@ name: Claude 멀티 PC 사용량 공유 저장소 Doc
 description: Mac·Windows 등 여러 PC의 Claude Code 일일 사용량을 하나의 Claude Doc에 모아 교차 집계하는 시스템 (2026-10-08)
 type: project
 originSessionId: 8ce9232a-cdfb-4b01-be53-d8aee2ebf4cb
-modified: 2026-12-06T23:08:25.874Z
+modified: 2026-12-08T23:13:02.538Z
 ---
 # 설계
 
@@ -77,3 +77,4 @@ modified: 2026-12-06T23:08:25.874Z
 - 12/04 08:15: 12/03은 DB에 이미 최종값(25,860,013 토큰, 16:30 export, v2)으로 올라가 있어 유지, 12/04 usage·account 신규 업로드(v1), db_cache·Drive 갱신
 - 12/07 08:10: 12/04(전일 최종, 416,931→30,617,239 토큰, v1→v2)·12/07 usage·account 업로드 (12/05·06은 사용 없음), db_cache·Drive 갱신
 - 12/08 08:10: 12/07(전일 최종, 409,315→40,099,205 토큰, v1→v2)·12/08 usage·account 업로드, db_cache·Drive 갱신
+- 12/09 08:15: 12/08(전일 최종, 429,715→52,885,090 토큰, v1→v2)·12/09 usage·account 업로드, db_cache·Drive 갱신 (artifact 도구 slug는 UUID 12cf0fc0-… 또는 URL로 지정)

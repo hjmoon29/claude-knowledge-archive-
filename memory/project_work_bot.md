@@ -199,3 +199,26 @@ metadata:
 - 설정 bots/tc-writer/config.json (제품군→폴더·기능정의서 탭·Figma 키). Figma 토큰은 projects:read 범위 없어 파일 목록 API 불가 → 키 고정
 - 시험 11/26: 좌욕스파 비데 BASH53-A → 90행·확인 필요 18건, 4분 30초·$1.28, 문서 생성 1jJ7Gmh1iQ5vMaR57t6bKnKQS5J81QI4earFCxNLokHI (04_living). TC 머리의 검토·승인 담당자 이름은 참고 문서 값 유지
 - index.html view tc_draft/tc_list·아이콘(백업 index.html.bak_20261126_tc). 미커밋, 팀 배포 zip 화이트리스트에 bots/tc-writer 추가 필요
+
+## 2026-12-08: 제품별 진행상황 — Jira 기한(duedate) 표시
+- jira_fill()이 duedate도 조회: 완료 칸=해결일(기존), 진행중·예정 칸=미완료 문서 기한 중 가장 늦은 날(없으면 빈칸), 메모 끝에 '· 기한 YYYY-MM-DD/기한 없음'
+- index.html: 미완료 칸 날짜 앞에 '~', 오늘 지난 기한은 빨간 '지남'(psLate, 화면 표시 시점 계산). 직접 입력한 예정일도 같은 표시 적용
+- 백업 product_status.py.bak_20261208_due, index.html.bak_20261208_due. 미커밋
+- 2026-12-09: 내 할 일 표 열 너비 고정(table.mtt + colgroup: 중요도 64·기한 92·할 일 나머지·시킨 사람 104·어떻게 210·버튼 252px, 기한·보류 버튼 칸 줄바꿈, 기한 지남 박스 margin -14px로 열 정렬, 시킨 사람 td 클래스 rq — 전역 .req(빨강)와 충돌 주의). 백업 index.html.bak_20261209_mtcols
+- 2026-12-09: 실행 직후 기한 팝업 — hub.py due_alert() + GET /api/due-alert(기한 지남 + my-tasks config alert_days일 이내, 기본 3, detail·how·quote·links 포함), index.html dueAlert()·#duedlg. 화면 열/새로 고침마다 뜸(사용자 요청), [오전까지 그만 보기](12시 전만)·[오늘 그만 보기] → localStorage hub.dueHideUntil, 제목줄 끌어서 이동, 항목 제목 눌러 세부 펼침, 항목별 완료·내 일 아님·보류(api run my-tasks mark). 백업 *.bak_20261209_duealert. 자동 동기화가 커밋·푸시함
+- 2026-12-09: 프로젝트 대응 — 상단 '🆕 왼쪽 표시가 가리키는 것'(pjSecNew: 새 메일·새 Jira·기한 지남/오늘 할 일, 누르면 해당 줄로 이동+깜빡임, 다른 탭이면 탭 전환), 새 항목 줄 .isnew(파랑)·기한 할 일 줄 .islate(빨강), 한눈에 6건 제한에서도 new는 포함. 백업 index.html.bak_20261209_pjnew
+- hub 재시작 주의: 실행 cmd가 `py -3 … || python -I hub.py` 라서 hub 프로세스를 죽이면 python 폴백으로 새 키·새 프로세스가 자동으로 뜸 → 따로 띄우면 8765 중복 LISTEN. 죽인 뒤 자동으로 뜬 것만 쓰면 됨
+- 2026-12-09: 업무봇 캐릭터 시안 4종 캔버스 https://claude.ai/artifact/CiuWfDxVmgmkedFNPr2rsf (코비 로봇·방울이 물방울·플러기 플러그·체키 메모, 자세 5종 기본/알림/작업 중/완료/걱정, 인라인 SVG viewBox 120, 생성 스크립트 세션 scratchpad gen_chr.py). 사용자 선택 대기 → 고르면 index.html 팝업·진행 막대·빈 화면에 적용
+- 2026-12-09: 코비+체키 결합안 3종 같은 캔버스에 추가(Hybrid·Kc1~3 보드: A 로봇 머리+메모 몸, B 클립보드 로봇, C 흰 메모+파란 테두리+안테나, 안테나 불빛=상태색), 생성 스크립트 scratchpad gen_hyb.py. 선택 대기
+- 2026-12-09: 코비/결합안은 '못생겼다'로 탈락 → 오리 캐릭터 '멍덕이'(노란 오리·멍한 흰 눈·주황 부리·머리 깃털 안테나=상태색·네이비 넥타이) Duck 보드 추가(같은 캔버스 x3040,y0), 생성 scratchpad gen_duck.py. 고라파덕 그대로 따라 그리기는 거절함(기존 캐릭터 복제 불가), 일반 오리 특징으로 대체. 사용자 확정 대기
+- 2026-12-09: 멍덕이 그림책 화풍(굵은 윤곽·서양배 몸)·자세 9종(기본·알림·깜짝·작업 중·생각 중·완료·걱정·졸림·인사)으로 Duck 보드 교체(h1120), scratchpad gen_duck2.py. 사용자가 Downloads\오리.JPG(고라파덕 그림)로 자세 만들기 요청 → 거절(기존 캐릭터 파생작). 원본 그대로 넣기는 가능하나 bot-hub 자동 동기화(git push)에 안 올라가게 gitignore 위치에 둘 것
+- 2026-12-09: 사용자 그림(Downloads\오리.JPG) 한 장 그대로 업무봇에 적용 — 배경 투명화해 runs/mascot/mascot.png(gitignore, 저장소 X), hub.py /mascot.png 라우트(없으면 404→화면에서 숨김), index.html masc(st,size) 헬퍼: 로고·기한 팝업 제목줄(alert/late)·진행 막대(work, 들썩임)·빈 화면(done)에 배지(! ✉ … ✓ ⏰ z)만 붙임. 그림 눈 표정 바꾸기 등 변형은 거절(기존 캐릭터 파생). 백업 index.html.bak_20261209_mascot
+- 2026-12-09: 진행 막대 오리 개선 — progHTML 하나로 모든 진행 막대 공통: 막대 위(.ptrack/.pduck) 진행률 위치를 따라 걷고(100%면 ✓), 진행률 모르면 좌우 왕복(roam). 1초 재그리기에도 끊기지 않게 animation-delay=-(now%주기). 로고·기한 팝업 유지. 빈 화면(done) 유지
+- 2026-12-09: 오리 추가 적용 — 결과 카드(실행 끝나면 오른쪽 위 6초 말풍선 ✓/!/중지), 프로젝트 새 항목 상자 제목 앞(✉), 빈 화면 emptyDuck(내 할 일·프로젝트 열린 할 일·프로젝트 없음), 자동 새로 확인 꺼짐 버튼(z), 켤 때 오른쪽 아래 인사 말풍선(창마다 1회, 기한 지남·오늘·새 메일·새 Jira 건수, 7초). 백업 index.html.bak_20261209_mascot2
+- 2026-12-09: 프로젝트 [새로 확인] 끝나면 화면 오른쪽 위 오리 말풍선(duckToast, 새 메일·Jira 건수 ✉/✓, 실패 !). 적용 9곳 모은 로컬 시안 Downloads\IoT업무봇_오리_적용시안.html(그림 상대경로 bot-hub/runs/mascot, 공개 게시 X). 백업 index.html.bak_20261209_mascot3
+- 2026-12-09: 오리 추가 — 토큰 리포트(오리 한마디: 마지막 끝난 날 vs 사용일 평균, 최대 사용일 막대 위 ! 오리), 상단 한도 70%↑⏰/90%↑!, 실행 중 글자 앞 오리(30초↑ ⏰ 오래 걸리네요), 실행 버튼 #go.running::before 오리, 왼쪽 메뉴 실행 중 봇 runduck(holdBusy→busyRedraw), 최근 실행 실패 줄 ! 오리. 백업 .bak_20261209_mascot4. Downloads\돼지.JPG(부리부리대마왕)도 변형 불가·그대로 사용만 가능 안내
+- 2026-12-09: 돼지(Downloads\돼지.JPG→runs/mascot/pig.png, 배경 투명·아래 띠 잘라냄) 추가. hub /mascot-pig.png(없으면 오리로 대체). mascSrc(st,key): 기본 split=작업 중·완료 돼지/알림·걱정·새 소식·꺼짐·인사·로고 오리, random=자리마다 랜덤(새로 고칠 때까지 고정), duck/pig 한 명만. 로고 그림 클릭으로 방식 순환(localStorage hub.mascMode). 백업 .bak_20261209_pig
+- 2026-12-09: 캐릭터 자주 등장 — 봇·프로젝트 제목 옆 캐릭터(상황 포즈), 화면 아무 캐릭터 클릭 시 콩 뛰고 상황 한마디 말풍선(mascLines: 기한 지남·오늘·새 소식·실행 중·한도·점심/오후/퇴근·팁 30%), 켠 뒤 2~4분부터 4~8분마다 화면 아래 빼꼼(mascPeek, 8초, '오늘은 그만 나오기' localStorage hub.peekOffUntil, 팝업 열림·창 숨김 땐 건너뜀). 백업 .bak_20261209_peek
+- 2026-12-09: 진행상황 일정 = 메일·메신저 우선 — bots/product-status/chat_dates.py: '지금 새로 가져오기'(jira_fill, 아침 PC 시작 루틴 포함) 끝에 최근 30일 Gmail(프로젝트 키워드)+메신저 보관본(~/scripts/calendar_wallpaper/data/messenger_archive, 제품 키워드 줄 ±3, 제품 전용 방은 전부)을 제품별 sonnet 1회로 읽어 단계 일정 추출(기간 표현→끝 날짜, done이면 완료). src '메일(자동)/메신저(자동)', 화면 점 ✉. Jira 날짜보다 우선, 직접·문서 정리 칸은 언급일 > 칸 수정일일 때만, 완료·해당없음·보류 칸 제외. Jira는 이 칸의 상태만 예정→진행중/완료로 따라감. 같은 자료면 Claude 재호출 안 함(runs/product-status/chat_dates_state.json). 상품기획이 보낸 '기능정의서'를 IoT 기능정의서 완료로 오판한 적 있어 프롬프트에 금지 규칙 추가. 백업 product_status.py.bak_20261209_chat, index.html.bak_20261209_chatdates
+- 2026-12-09: 사용자 요청으로 프로젝트 대응 제목(제품명) 옆 캐릭터·'왼쪽 표시가 가리키는 것' 상자 캐릭터 제거(🆕 복원)
+- 2026-12-09: 업무 도구 봇 제목 옆 캐릭터도 제거 (제목 옆 캐릭터는 전부 없음)
