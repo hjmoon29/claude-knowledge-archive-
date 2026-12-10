@@ -1,9 +1,10 @@
 ﻿# Memory Index
 
-- [IoCare+ Figma 프로젝트 구조](project_iocare_figma.md) — IoCare+(62파일)+중국ODM(2파일) 전체 (09-21 전체학습, 12-04 변경분 갱신: 25개 수정·버전 최신화, 토큰 projects:read 없음→신규 파일 감지 불가)
+- [Figma·위키 전체 학습본 (12/10)](reference_learn_cache_20261210.md) — Downloads\figma_learn_20261210(63파일 화면글자 전체)·wiki_learn_20261210(23스페이스 19,709페이지 본문), 질문 시 grep
+- [IoCare+ Figma 프로젝트 구조](project_iocare_figma.md) — IoCare+(62파일)+중국ODM(2파일) 전체 (09-21 전체학습, 12-04·12-10 변경분 갱신: 12-10은 14개 수정[좌욕스파 비데 v1.17·홈 v1.38·Tuya 에러 DP 기준·AI스피커 종료일 등], 토큰 projects:read 없음→신규 파일 감지 불가)
 - [IoCare+ 앱 디바이스 스펙](figma_app_device_specs.md) — AOS 9.0+·iOS 15+ 최소사양, 태블릿 미지원(폰 전용 UI), 세션 토큰 정책
-- [Figma 파일별 페이지 ID 전체 목록](figma_page_ids.md) — 64개 파일 메인페이지 ID·추가페이지 맵 (09-21 최신화, 12-04 변경 25개 파일 페이지ID 하단 표로 재조회)
-- [IoCare+ Figma 주요 화면 섹션 구조](figma_screen_sections.md) — 14개 파일 페이지별 실제 프레임/섹션 (09-21 심층 학습, 12-04 변경분 신규 섹션 추가: 비데 v1.16 좌욕스파·공통 v1.33·정수기 v1.39·로봇청소기·청정기 2.0이관·루틴 v2.00 등)
+- [Figma 파일별 페이지 ID 전체 목록](figma_page_ids.md) — 64개 파일 메인페이지 ID·추가페이지 맵 (09-21 최신화, 12-04 변경 25개·12-10 변경 14개 파일 페이지ID 하단 표로 재조회)
+- [IoCare+ Figma 주요 화면 섹션 구조](figma_screen_sections.md) — 14개 파일 페이지별 실제 프레임/섹션 (09-21 심층 학습, 12-04 변경분 신규 섹션 추가: 비데 v1.16 좌욕스파·공통 v1.33·정수기 v1.39·로봇청소기·청정기 2.0이관·루틴 v2.00 등, 12-10 좌욕스파 비데홈 정식·로봇청소기·AI서비스 스펙제외)
 - [Gmail MCP 디버깅 작업](project_gmail_mcp_debug.md) — Gmail MCP 서버 정상화 확인 완료 (2026-05-29)
 - [제품군별 이메일 분류 (매트리스/비데/모션베드)](project_email_product_summary.md) — IoCare+ 3개 제품군 기획·버그·Figma 이메일 요약 (2026-04~05)
 - [IoCare+ 장소설정 기획서 v1.05](project_iocare_loc_planning.md) — LOC 장소설정 19개 섹션 전체 정책 (장소선택/추가/관리/멤버초대/QR/제품관리 등)
@@ -13,7 +14,7 @@
 - [Figma 매일 학습 선호](feedback_figma_learning.md) — 거의 매일 Figma 전체 파일 재학습·버전 최신화 요청 (자동화 대신 대화 시작 시 제안)
 - [Confluence wiki 업데이트 워크플로우](project_wiki_workflow.md) — wiki.coway.com 사내 Confluence curl+PowerShell REST API 방식 (Rovo MCP 미지원)
 - [IoT IMS (IoCare 통합관리시스템)](reference_iot_ims.md) — 사내 어드민(ims.iot.coway.com), IoCare/NECOA 2종, 플랫폼·공지·다국어·소모품 관리, IoT플랫폼개발팀 총괄
-- [CWIOTSVC Wiki 전체 구조 맵](project_wiki_cwiotsvc_structure.md) — IoT 서비스 스페이스 구조·36개 제품·23개 서비스고도화·주요 논의 페이지ID (09-21 전체학습, 12-04 변경분 갱신: 페이지 109건·신규 프로젝트[아이콘 아이스 원가절감·대만향 비데2종·매스 제습청정기·HALO S·태국향·말련향·식기세척기·뉴마이티S])
+- [CWIOTSVC Wiki 전체 구조 맵](project_wiki_cwiotsvc_structure.md) — IoT 서비스 스페이스 구조·36개 제품·23개 서비스고도화·주요 논의 페이지ID (09-21 전체학습, 12-10 전 스페이스 재학습[AI스피커 종료 427526405·4탭 직행 427527010·바로+서비스 427526936], 12-04 변경분 갱신: 페이지 109건·신규 프로젝트[아이콘 아이스 원가절감·대만향 비데2종·매스 제습청정기·HALO S·태국향·말련향·식기세척기·뉴마이티S])
 - [IoCare+ 지식베이스 챗봇 개발](project_iocare_chatbot.md) — RAG 챗봇 개발 현황, 임베딩 저장 미완료(Voyage AI rate limit), 다음 단계 정리 (2026-08-03)
 - [LEGACT 수면 센서 민감정보 동의/미동의 협의](project_legact_consent.md) — 미동의→재동의 복귀 이슈·4가지 해결안·개인정보 수집 관점 검토 (2026-08-04, 논의 진행 중)
 - [스마트 매트리스 슬립싱크 & 파이어쉴드 슬립싱크 기획](project_slipsync_fireshield.md) — 두 신규 매트리스 제품 IoCare+ 앱 적용 기획 (제어유무·센서정책·등록플로우, 2026-08-28)
@@ -29,7 +30,7 @@
 - [PC 교체 대비 스케줄 이관 계획](project_pc_migration_plan.md) — 스케줄 로컬 이관 완료(09-21). 10-28 이사 키트 제작(scripts\migration, export는 직접 실행)
 - [Python 3.12 로컬 설치](project_python_install.md) — Python 3.12.10 + openpyxl/pandas/requests/Pillow/xlsxwriter 설치 완료. xlsx·API·데이터 분석에 활용 가능 (2026-09-17)
 - [코웨이 Claude Code 구독 전환 완료](project_claude_code_subscription.md) — AWS Bedrock PoC 조기 종료 → Anthropic 정액 구독 전환 완료, 담당 IT서비스개발팀 유주연 (2026-10-01)
-- [네이버웍스 알림 발송 준비](project_naverworks_notify.md) — Bot API 2.0 JWT 모듈·설정템플릿·가이드 작성 완료, 자격증명 발급 대기 (2026-10-02)
+- [네이버웍스 알림 발송 준비](project_naverworks_notify.md) — Bot API 2.0 모듈 완료, 자격증명(Admin 승인) 대기. 12/10 공식 봇 포기 → bots/works_send.py로 업무봇 메신저 브라우저가 나와의 대화에 직접 씀(회의록 완료 알림 메일+메신저)
 - [Figma 파일 쓰기 능력](reference_figma_write_capability.md) — claude.ai Figma 커넥터 use_figma로 직접 쓰기 가능(2026-10-08 확인), 이전엔 Plugin만
 - [claude-talk-to-figma-mcp 세팅](project_figma_talk_setup.md) — Figma 직접 쓰기 MCP 세팅 완료(Bun+WebSocket+Companion Plugin), 매트리스 v1.12 작업안 반영 대기 (2026-10-06)
 - [주간보고 Google 문서 & 담당 파트](reference_weekly_report.md) — 팀 주간보고 Docs URL, 담당 파트: LIVING·BEREX (2026-10-06)
@@ -44,7 +45,7 @@
 - [중국 ODM 판단 기준](feedback_china_odm_source.md) — KING CARE는 중국 매트리스 기획서(Figma 99_중국 ODM)만 기준, 국내 기획서 비교 금지
 - [숫자 전체 표기 선호](feedback_full_numbers.md) — 토큰 수치는 약어(12.1M) 대신 전체 값(12,147,244)으로
 - [시트 병합 셀 확인](feedback_sheet_merged_cells.md) — 소모품 정의서 빈칸은 병합일 수 있음, include_grid_data로 merges 확인
-- [IoT업무봇(Beta) (bot-hub)](project_work_bot.md) — 11/26 통합테스트 TC 작성 봇(기능정의서·Figma→Drive TC 시트) 추가, 11/25 PC 시작 시 전부 새로 받아오기(IoTWorkBot_Startup, 8시대 예약 비활성)·문서이력→Jira 자동(doc_sync)·진행상황을 프로젝트 대응으로 통합, 11/12 프로젝트 대응 봇(메일·Jira·할일·파일) 추가, 11/11 앱 연결 QR·URL 등록 봇 추가, 11/04 회의록 작성봇(PC 음성인식→위키) 추가, 11/04 내 할 일 아침 결과 워드(docx) 저장으로 변경, 10/29 내 할 일 봇·Figma UX 기획봇 추가(3번째, 미검증 draw), 10/27 개명·팀 배포 zip·설치 포털 URL(artifact QCbZVKMQ), 구 봇 허브, Jira 하위문서·기획 사양 정리(wiki)·QA 대응(엑셀 메일·예약)·토큰 리포트·IoT IMS 조회(10/22), 코웨이 디자인 통합·창없는 실행(10/23), 미푸시
+- [IoT업무봇(Beta) (bot-hub)](project_work_bot.md) — 12/09 메일·메신저 확인 도구(bots/inbox) 추가, 11/26 통합테스트 TC 작성 봇(기능정의서·Figma→Drive TC 시트) 추가, 11/25 PC 시작 시 전부 새로 받아오기(IoTWorkBot_Startup, 8시대 예약 비활성)·문서이력→Jira 자동(doc_sync)·진행상황을 프로젝트 대응으로 통합, 11/12 프로젝트 대응 봇(메일·Jira·할일·파일) 추가, 11/11 앱 연결 QR·URL 등록 봇 추가, 11/04 회의록 작성봇(PC 음성인식→위키) 추가, 11/04 내 할 일 아침 결과 워드(docx) 저장으로 변경, 10/29 내 할 일 봇·Figma UX 기획봇 추가(3번째, 미검증 draw), 10/27 개명·팀 배포 zip·설치 포털 URL(artifact QCbZVKMQ), 구 봇 허브, Jira 하위문서·기획 사양 정리(wiki)·QA 대응(엑셀 메일·예약)·토큰 리포트·IoT IMS 조회(10/22), 코웨이 디자인 통합·창없는 실행(10/23), 미푸시
 - [업무 봇 화면 주 사용](feedback_work_bot_primary.md) — 반복 업무는 대화창보다 업무 봇 화면에서, 대화창은 봇 수정·봇에 없는 일 (2026-10-26)
 - [Edge Claude 확장 연결](project_edge_claude_extension.md) — 크롬 차단→Edge 연결 성공, 네이버웍스 메신저 대화 읽기 실사용(말련향 사양정리 docx, 로그인 필요) (2026-10-28)
 - [직원 커뮤니케이션 봇(구 친밀도)](project_intimacy_bot.md) — 11/11 명칭 변경, 업무봇 '기타' 그룹, 직원↔직원 상호작용 순위·나만 보기(gitignore), 메신저 Playwright 로그인 대기 (2026-11-04)
@@ -52,7 +53,7 @@
 - [일일 업무메모 참고](feedback_daily_work_memo.md) — ~/Downloads/yymmdd_업무내용.txt(CP949)도 업무 답변 소스, 상단 계정·비번·카드정보는 절대 인용 금지 (2026-10-28)
 - [Ziggle 마우스 지글러](project_ziggle.md) — 트레이 On/Off 화면보호기 방지, PowerShell+vbs(exe는 보안 삭제), 바탕화면 ziggle.lnk (2026-11-05)
 - [IoT기능정의서 = CW_IoCare_제품_기능정의서](reference_iot_func_def.md) — 팀 내 호칭, 최신 v2.98_20261207, description은 타 문서 번호 참조 금지(풀어 쓰기) 구글시트 1w15PUJ…, 버전 자주 바뀜 (2026-11-09)
-- [2027 IoCare 1.0 이관 계획](project_iocare1_wp_migration.md) — 내 담당=정수기 IoT 9·비데 5(BAS37-A/B·38-A/B·BAS37-B 리퍼브, Wi-Fi&BLE 정책 이관) 14건, 청정기 제외, NFC 47건 이관 제외 확정(11/27), 위키 405837425 「IoCare 1.0 제품 (정수기,비데) IoCare+ 이관 계획 초안 (261127)」 v0.8 정리본(12/03, 14건·안A·B 2안·통합테스트 미진행·종료 공지·1.0 등록 차단 방안), 26/12 중순 착수·상반기 완료, QA v27.3~v27.5
+- [2027 IoCare 1.0 이관 계획](project_iocare1_wp_migration.md) — 내 담당=정수기 IoT 9·비데 5(BAS37-A/B·38-A/B·BAS37-B 리퍼브, Wi-Fi&BLE 정책 이관) 14건, 청정기 제외, NFC 47건 이관 제외 확정(11/27), 위키 405837425 「IoCare 1.0 제품 (정수기,비데) IoCare+ 이관 계획 초안 (261210)」 v0.10 정리본(12/10 취소선 삭제·대만 정수기 1차 우선, 싱가포르 안①2차/안②1차 ~12/14 결정; 이전 v0.8 12/03, 14건·안A·B 2안·통합테스트 미진행·종료 공지·1.0 등록 차단 방안), 26/12 중순 착수·상반기 완료, QA v27.3~v27.5
 - [좌욕스파비데 사용량 리포트(제품제어)](project_spa_bidet_usage_report.md) — 12/07 시트 v0.06_261207 개발 전달용 정리(작업 중 탭 삭제·미결 6건 이관)·위키 v11 반영, 12/01 앱 설계 방향 정의 위키 426509921 생성, 공식 표기 '좌욕스파 비데', 11/12 기능정의서 v2.78 +1분 행 추가, 리포트 화면 X·제품제어만, Figma 섹션 22126:702 v4(축약 펼침·논점 패널 11/10), 엑셀 4셀 반영 완료, 개발·기획 답변 대기
 - [말련향 정수기 Jira 2810 정비](project_malaysia_wp_jira.md) — 하위문서 22건 담당 문효준, 알림·루틴·소모품은 대만 아이콘 프로 열 작성 후 복제 (2026-11-10)
 - [본사 IoT 업무 주관부서·담당자 (말련향, Drive 구글문서)](project_malaysia_rnr_doc.md) — Drive 구글 문서(19DqANPl…)가 원본, Docs API로 수정, 12/04 _261204 법인 메일 발송 준비(참조 IoT개발실 11명)
@@ -77,10 +78,13 @@
 - [Figma 작업안·SPEC제외 = 미확정](feedback_figma_wip_pages.md) — '작업안' 페이지와 'SPEC 제외' 덮개 영역은 확정 UX 검색에서 제외(bbox 겹침 확인) (2026-11-19)
 - [통합테스트 주관 = IoT기획팀](feedback_integration_test_owner.md) — 모든 제품 대응에서 통합테스트는 우리 팀 주관, 플랫폼개발팀 X (2026-11-24)
 - [수정 파란색·삭제 취소선](feedback_edit_marking.md) — 문서 수정은 파란색, 삭제는 바로 지우지 말고 취소선 (2026-11-24)
-- [제품등록 정리안 페이지](project_reg_cleanup_page.md) — 제품등록 Figma 파일 내 새 페이지 29700:3, 정리안·연결방식별·제품별 화면 플로우 (2026-11-24)
+- [제품등록 정리안 페이지](project_reg_cleanup_page.md) — 예시로 만든 페이지(29700:3), 12/09 삭제됨·중요하지 않아 후속 불필요 (2026-12-10)
 - [QA 버전 표기 규칙](feedback_qa_version_notation.md) — 일정표 QA·운영배포 칸 'YY.M'은 날짜 아닌 앱 QA 버전(27.2=27년 2월 QA)
 - [시트 취소선 = 제외 모델](feedback_sheet_strikethrough_removed.md) — 기획 시트에서 취소선+회색 행은 취소·제외 모델, 값만 말고 서식도 조회 (2026-11-25)
 - [Playwright MCP 설치](project_playwright_mcp.md) — Node v26.14.0 + playwright MCP user 범위 등록 (2026-12-01), IMS는 재허락 전 사용 금지
 - [IoT SDK·Tuya SDK 위키 위치](reference_iot_sdk.md) — 자사 SDK 스페이스 CWIOTDSK(2024 정체), Tuya 구조 248718079, 프로토콜 표준화 405833376, SDK 문서 MCP 인증 필요 (2026-12-04)
 - [대만향 비데 타임존 정책](project_taiwan_bidet_timezone.md) — BLE 비데 Asia/Seoul 고정 → 대만 1시간 오차, Jira 3340·3341 팀 내 검토 코멘트(12/07), 타팀 전달은 확정 후
 - [메일 초안·발송 구분](feedback_mail_draft_vs_sent.md) — 본인 From 메일도 초안일 수 있음, in:sent로 확인 후 '회신 완료' 표기 (12/08 오류)
+- [사용설명서 이미지 언어 = 매뉴얼 언어](feedback_manual_language.md) — 앱 지원 언어 아닌 매뉴얼 언어 기준, 말련 아이콘 프로는 영어만 (12/09 정정)
+- [아이콘 프로 사용설명서 IoT 회신](project_iconpro_manual_iot.md) — 12/09 말련·태국 회신 발송, 태국어 이미지 문구 태국법인 문성민님 확인 대기(Jira 3515), 요청 오면 재대응
+- [사진정리 아이폰 앱](project_photocull_app.md) — 기준(말로)대로 사진첩 정리, 기기 안 판단·즉시 삭제, Downloads\PhotoCull, Mac 빌드 필요·미시험 (2026-12-09)

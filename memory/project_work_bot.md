@@ -222,3 +222,38 @@ metadata:
 - 2026-12-09: 진행상황 일정 = 메일·메신저 우선 — bots/product-status/chat_dates.py: '지금 새로 가져오기'(jira_fill, 아침 PC 시작 루틴 포함) 끝에 최근 30일 Gmail(프로젝트 키워드)+메신저 보관본(~/scripts/calendar_wallpaper/data/messenger_archive, 제품 키워드 줄 ±3, 제품 전용 방은 전부)을 제품별 sonnet 1회로 읽어 단계 일정 추출(기간 표현→끝 날짜, done이면 완료). src '메일(자동)/메신저(자동)', 화면 점 ✉. Jira 날짜보다 우선, 직접·문서 정리 칸은 언급일 > 칸 수정일일 때만, 완료·해당없음·보류 칸 제외. Jira는 이 칸의 상태만 예정→진행중/완료로 따라감. 같은 자료면 Claude 재호출 안 함(runs/product-status/chat_dates_state.json). 상품기획이 보낸 '기능정의서'를 IoT 기능정의서 완료로 오판한 적 있어 프롬프트에 금지 규칙 추가. 백업 product_status.py.bak_20261209_chat, index.html.bak_20261209_chatdates
 - 2026-12-09: 사용자 요청으로 프로젝트 대응 제목(제품명) 옆 캐릭터·'왼쪽 표시가 가리키는 것' 상자 캐릭터 제거(🆕 복원)
 - 2026-12-09: 업무 도구 봇 제목 옆 캐릭터도 제거 (제목 옆 캐릭터는 전부 없음)
+- 2026-12-09: 상단 로고를 웃는오리(Downloads\웃는오리.PNG → runs/mascot/smile.png, 배경 제거, /mascot-smile.png 경로)로 변경. 돼지만 모드일 때만 돼지, 그림 없으면 mascot.png로 대체
+- 2026-12-09: 로고 웃는오리를 연한 파란 원(44px, 흰 테두리) 안에 넣어 잘 보이게 함. 켤 때 인사(greetDuck)와 고개 내미는 캐릭터(mascPeek, alert/late 제외)도 웃는 오리(mascSmile)로 변경
+- 2026-12-09: 로고 원 배경 제거 → 웃는오리 얼굴 부분 확대 그림(runs/mascot/smile-face.png, 대비·채도·선명도 보정, /mascot-face.png) 46×44 + 얇은 흰 윤곽
+- 2026-12-09: 좌측 상단 로고를 기본 '오리'(mascot.png)로 되돌림. 로고 클릭 → 메뉴(.logomenu): 로고 캐릭터 오리/해달(Downloads\해달얼굴.JPG에서 얼굴 1개 잘라 runs/mascot/otter.png, /mascot-otter.png) + 캐릭터 방식 4종. localStorage hub.logoChar
+- 2026-12-09: 해달 로고 테두리 흰 띠 보정(안쪽 흰 띠를 얼굴색으로 덮고 윤곽선 새로 그림), 주소 ?v=2
+- 2026-12-09: 캐릭터 배지 개선 — ⏰·✉ 이모지를 흰 선 SVG(시계·봉투)로, 배지 20px+그림자, 32px 미만 캐릭터는 .sm 작은 배지. 역할 분담(돼지=작업·완료)은 유지 확정
+- 2026-12-09: 해달 로고 윤곽선(검은·회색 선) 제거 — 파란 면 안쪽만 원형으로 잘라 외곽까지 파란색, 대비·채도·선명도 보정, ?v=3
+- 2026-12-09: 고개 내미는 캐릭터(mascPeek)는 항상 웃는 오리(돼지만 모드 제외). 업무 도구 맨 아래 '🎮 쉬어가기 · 톡톡 잡기' 카드(#gamecard, 기본 접힘): 30초, 3×3 구멍, 오리+1·웃는오리+2·해달+3·돼지−3, 갈수록 빨라짐, 최고 기록 localStorage hub.gameBest, 프로젝트 대응 화면에선 숨김. 사용자 그림 파일을 그대로 표시만
+- 2026-12-09: 프로젝트 '새로 확인 끝!' 알림은 항상 돼지(duckToast 4번째 인자 pig)
+- 2026-12-09: 규칙 확정 — 진행 중(work)·다 됨(done) 표시는 캐릭터 방식과 무관하게 항상 돼지(mascSrc). '오리만'→'오리 위주'로 명칭 변경
+- 2026-12-09: 톡톡 잡기 게임을 왼쪽 메뉴 '쉬어가기 > 톡톡 잡기'로 이동(body.gamemode 때 본문=게임 카드만, 다른 도구 고르거나 프로젝트 대응 가면 closeGame)
+- 2026-12-09: 말 거는 캐릭터(peek·greet) 가시성 개선 — 말풍선 파란 2px 테두리+그림자+'💬 한마디'+꼬리, 캐릭터 뒤 노란 후광, 말풍선 톡 튀어나옴·오리 흔들기, peek 위치 화면 안으로(bottom 14px)
+- 2026-12-09: 오른쪽 아래 '웃는 오리 깨우기' 버튼(#wakebtn, 졸고 있는 z) → mascPeek(true): '오늘은 그만' 설정 무시하고 바로 등장, 55% 확률로 WAKE_LINES 아무 말, 나머지는 상황 말. 말하는 동안 버튼 숨김
+- 2026-12-09: 상단 바 색 안 6종(남색·슬레이트·차콜·세이지·블루그레이·밝은 흰색) 로고 메뉴에서 선택(html[data-top], localStorage hub.topColor, 기본 navy). 비교 이미지 Downloads\IoT업무봇_상단바_색상안.png
+- 2026-12-09: 상단 바 기본색을 '밝은 흰색'(light)으로 확정
+- 2026-12-09: '전체 새로 확인' 무반응 수정 — 전체 진행상황 화면(psMainHTML)에 진행 배너(pjRunBanner, 돼지가 막대 위를 걸음, 폭 제한 sticky) + 왼쪽 버튼이 '돼지 확인하는 중…'(비활성). 배지 .sm 추가로 깨졌던 진행 막대 돼지·왼쪽 메뉴 실행중 표시 replace를 정규식으로 수정
+- 2026-12-09: 말 거는 웃는 오리 말풍선에 대응 버튼(기한 목록·내 할 일·프로젝트 대응·진행 화면·토큰·톡톡/달리기·다른 얘기·10분 뒤) + 닫기 누를 때까지 유지(peekAct). 쉬어가기 메뉴 아이콘을 선 아이콘(game-run·game-tap)으로, '돼지 달리기'(캔버스 러너, 사용자 돼지 그림 그대로 + 직접 그린 서류·커피·상자 장애물, 스페이스/↑/클릭, 길게 누르면 높이, hub.runBest)를 톡톡 잡기 위에 추가
+- 2026-12-09: 돼지 달리기 개편 — 달릴 때 좌우 흔들림·점프 시 기울기, 최대 3단 점프(남은 점프 표시), 2단 서류탑(108~124)·3단 초고층(176~186), 별 +10·방패·10연속 콤보·고층 통과 보너스, 점수 따라 낮→노을→밤, 이정표 한마디, 일시정지(P/Esc·창 전환 시 자동)·게임 종료·기록 보기(상위 10, hub.runRecords)
+- 2026-12-09: 돼지 달리기에 ☕ 커피 부스트(잠깐 무적·속도 1.4배·점수 2배), 달리기 캐릭터 선택(돼지·오리·해달, 사용자 그림 그대로, hub.runChar), 오늘의 도전 3개(날짜별 고정, 하루 누적, 성공 +50, hub.runDaily) 추가
+
+## 12/09 메일·메신저 확인 도구 (bots/inbox, 내 업무 그룹 order 4)
+- Gmail(my_tasks.gmail) + 메신저 보관소(scripts/calendar_wallpaper/data/messenger_archive) → Claude sonnet 분류 reply/todo/info/private(private은 내용 저장 X)
+- '메신저 지금 새로 받기'는 morning_routine.read_messenger(allow_login=False) 호출
+- 저장 runs/inbox/items.json(7일)·state.json(last_check, 처음 24시간)
+- 숨은 기능: done·read(Gmail modify 권한 없으면 안내)·task(my-tasks tasks.json에 직접 추가)·draft(보내지 않음)
+- 화면: renderInbox, 30분 자동 확인(localStorage hub.ibAuto, 메신저는 받아 둔 것) → 새 reply 생기면 mascPeek(true, line)으로 오리 알림. 백업 index.html.bak_20261209_inbox
+- 2026-12-10: 전체 진행상황 '마지막 Jira 반영 35일 전' 오표시 수정 — 원인: PC 켠 직후 G: Drive 미연결 때 화면이 로컬 runs/product-status/products.json(11/04에 멈춘 사본)을 읽고 브라우저가 ps를 계속 캐시, '전체 새로 확인'은 projects refresh라 진행상황을 다시 안 읽음(실제 Drive 파일은 매일 아침 jira_fill로 갱신 중). 수정: _drive_root Windows에서 최대 20초 재시도, Drive 저장 시 로컬 사본도 복사, 화면은 전체 진행상황 들어갈 때·프로젝트 모드 진입·새로 확인 끝날 때 psLoad(). 백업 *.bak_20261210_psreload / product_status.py.bak_20261210_local
+- 2026-12-10: 우측 상단 토큰 한도(#limits) 옆 오리(70%↑⏰/90%↑!) 제거. 백업 index.html.bak_20261210_limduck
+- 2026-12-10: 메일·메신저 확인 — 선형 SVG 아이콘(ICON_PATHS inbox: 봉투+말풍선), Claude 판단 mine(내 업무)/watch/none(확실히 신경 안 써도 됨, 담당 프로젝트 소식은 none 금지) 추가, reply/todo는 항상 mine. 화면: mine 파란 배경+'★ 내 업무' 칩·탭, none 흐리게(호버 시 선명)+'신경 안 써도 됨'. 예전 항목은 backfill_mine(refresh 때 자동). 백업 *.bak_20261210_ibmine
+- 2026-12-10: 메일·메신저 확인 '대화방 열기'가 메신저 첫 화면(공지알림)으로 가던 문제 — 네이버웍스 웹은 방을 열어도 URL이 '#/'로 안 바뀜(딥링크 없음, data-key=채널번호만 있음). 버튼을 '대화방 열기 (방 이름 복사)'로: 방 이름 클립보드 복사+메신저 탭(worksTalk) 열기. morning_routine이 data/messenger_archive/rooms.json(방→url·key) 저장, inbox.room_link()는 방별 URL 생기면 그걸 씀. 딥링크 형식 시험하려다 메신저 로그인 풀림(브라우저 닫으면 세션 끊김) → 다음 PC 시작 루틴에서 재로그인. 백업 *.bak_20261210_roomurl/_ibroom
+- 2026-12-10: 업무 도구 왼쪽 메뉴 묶음 접기 — 묶음 제목 버튼(data-grp) 클릭으로 접기/펴기, localStorage hub.grpClosed(기본 접힘: 사내 예약·리포트·쉬어가기), 접힌 묶음은 개수·빨간 점(배지)·'실행 중' 표시, 현재 보고 있는 도구의 묶음은 항상 펼침. 사용자가 즐겨찾기·숨기기·검색 대신 '묶음 접기'만 선택. 백업 index.html.bak_20261210_grpfold
+- 2026-12-10: 회의록 작성 '바로 녹음' — file 필드 record:true → recHTML(녹음 시작/일시정지/끝내고 회의록 만들기/취소, 시간·음량 막대), MediaRecorder(webm/opus, Safari는 mp4→m4a) 5초 조각, 끝내면 다운로드 폴더에도 한 부 저장 후 자동 submit, 녹음 중 창 닫기 경고. Mac용 '처음 설치.command' 추가(faster-whisper 포함). 실제 마이크 녹음 시험은 사용자 몫(미검증). 백업 index.html/bot.json .bak_20261210_rec
+- 2026-12-10: 클로바노트 대본 자동 감지 — minutes.watch_clova(): ~/Downloads(+config watch_dirs) 새 txt 중 '화자 시각' 줄 3개↑만(업무내용·비번 이름 제외, 감지 켠 시각 이후·PC별 seen, runs/minutes/clova_watch.json) → 사본으로 start(제목=첫 줄, 날짜=머리말) + 토스트/Mac osascript 알림. hub.py watch_loop가 bot.json "watch":{action,every:120} 실행(일반 장치). 위키 게시는 수동. 시험 대본으로 감지→초안 ready 확인 후 삭제. 회의록 화면에 '클로바노트에서 녹음 ↗' 버튼(웹 열기만, 녹음 버튼 자동 클릭은 안 함). 백업 *.bak_20261210_clova
+- 2026-12-10: 회의록 완료 알림 — minutes.notify_done(job)(worker ready/error 직후): Gmail(gmail.json 'to', config notify_to로 변경 가능) 제목 '[IoT업무봇] 회의록 완성 — 제목' + 회의록 미리보기 본문, PC 토스트/Mac 알림, 네이버웍스는 ~/scripts/naverworks_notify.py 자격증명 채워지면 자동 발송(지금은 YOUR_… 값이라 조용히 건너뜀). 시험 메일 수신 확인 후 시험 작업 삭제. 사용자 결정: 네이버웍스 공식 봇(①) IT 승인 요청 진행, 승인 전엔 메일. 백업 worker.py.bak_20261210_notify
+- 2026-12-10: 사용자 결정 — 네이버웍스 공식 봇 승인 요청 안 함(포기). 대신 bots/works_send.py send_self(text): 업무봇 메신저 프로필(~/.playwright-works-profile, 화면 밖 창)로 '나와의 대화'(li.item_chat data-key 93346586, 이름 '문효준 님[IoT기획팀' 폴백)에 #message-input(contenteditable) insert_text+Shift+Enter 줄바꿈+Enter 전송, 로그인 풀리면 works_login.try_login 자동, 브라우저 사용 중이면 45초×4 재시도. 회의록 완료 시 메일 + 메신저(나와의 대화) 둘 다 발송(config messenger_self=false로 끔). 종합 시험 메일·메신저 발송 확인
