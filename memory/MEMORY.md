@@ -73,6 +73,7 @@
 - [다음 주 할 일 (11/16~)](project_pending_next_week_20261116.md) — 비데 계정별 리포트는 11/16 홍민재님 확인으로 해결(mbrSeq별), RMCM02 후속 남음, 다음 주 첫 대화에서 상기 (11/13 보류)
 - [IoCare+ 웹 프로토타입 복사본](project_iocare_plus_proto.md) — 고도화 실험용 PWA, projects/iocare-plus-proto, v1 기능·v2 디자인 커밋 (2026-11-13)
 - [사용자 담당 제품](user_product_ownership.md) — 말련향 정수기 주담당, 태국향은 최린아님 정·본인 부, 대만향 더매너 비데 플러스·더블케어 비데(Jira 3340·3341, 11/25), 좌욕스파 비데, 1.0 이관(정수기 IoT·비데) (11/18)
+- [결과물은 워드(docx)로](feedback_output_word.md) — 초안·정리 문서는 md 말고 docx로 Downloads에 저장 (2026-12-14)
 - [작업 결과물은 다운로드 폴더](feedback_save_to_downloads.md) — 산출물 파일은 모두 C:\Users\20020911\Downloads에 저장 (2026-11-18)
 - [IoT 기능 예시앱 5종](project_iot_example_apps.md) — Downloads\IoT_예시앱 작성 완료·검증 전, 11/20 이어서 브라우저 확인 (2026-11-19 중단)
 - [Figma 작업안·SPEC제외 = 미확정](feedback_figma_wip_pages.md) — '작업안' 페이지와 'SPEC 제외' 덮개 영역은 확정 UX 검색에서 제외(bbox 겹침 확인) (2026-11-19)
@@ -87,4 +88,5 @@
 - [메일 초안·발송 구분](feedback_mail_draft_vs_sent.md) — 본인 From 메일도 초안일 수 있음, in:sent로 확인 후 '회신 완료' 표기 (12/08 오류)
 - [사용설명서 이미지 언어 = 매뉴얼 언어](feedback_manual_language.md) — 앱 지원 언어 아닌 매뉴얼 언어 기준, 말련 아이콘 프로는 영어만 (12/09 정정)
 - [아이콘 프로 사용설명서 IoT 회신](project_iconpro_manual_iot.md) — 12/09 말련·태국 회신 발송, 태국어 이미지 문구 태국법인 문성민님 확인 대기(Jira 3515), 요청 오면 재대응
+- [아이콘 프로 태국어 앱 문구 확정본](project_iconpro_thai_app_strings.md) — 12/11 태국법인 확정 9건(등록 제품 없음 문구만 끝에 ไว้ 추가), 앱 태국어 번역 시 그대로 적용
 - [사진정리 아이폰 앱](project_photocull_app.md) — 기준(말로)대로 사진첩 정리, 기기 안 판단·즉시 삭제, Downloads\PhotoCull, Mac 빌드 필요·미시험 (2026-12-09)
