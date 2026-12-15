@@ -80,3 +80,4 @@ modified: 2026-12-09T23:02:25.989Z
 - 12/09 08:15: 12/08(전일 최종, 429,715→52,885,090 토큰, v1→v2)·12/09 usage·account 업로드, db_cache·Drive 갱신 (artifact 도구 slug는 UUID 12cf0fc0-… 또는 URL로 지정)
 - 12/10 08:05: 12/09(전일 최종, 346,390→167,166,072 토큰, v1→v2)·12/10 usage·account 업로드, db_cache·Drive 갱신 (db_cache에 Mac 12/09 문서도 추가). 도구: db_query(where date>=)로 버전 확인 → db_write set(ifVersion)
 - 12/14 08:30: 12/10(전일 최종, 449,794→29,519,323 토큰, v1→v2)·12/14 usage·account 업로드 (12/11~13은 사용 없음), db_cache·Drive 갱신
+- 12/15 08:10: 12/14(전일 최종, 630,825→64,698,767 토큰, v1→v2)·12/15 usage·account 업로드, db_cache·Drive 갱신

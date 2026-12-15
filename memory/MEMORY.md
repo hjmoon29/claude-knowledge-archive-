@@ -52,7 +52,7 @@
 - [예약 작업 창 숨김](project_scheduled_tasks_hidden.md) — Claude* 작업 8개 run_hidden.vbs(wscript)로 실행, 백업 scripts\task_backup_20261104 (2026-11-04)
 - [일일 업무메모 참고](feedback_daily_work_memo.md) — ~/Downloads/yymmdd_업무내용.txt(CP949)도 업무 답변 소스, 상단 계정·비번·카드정보는 절대 인용 금지 (2026-10-28)
 - [Ziggle 마우스 지글러](project_ziggle.md) — 트레이 On/Off 화면보호기 방지, PowerShell+vbs(exe는 보안 삭제), 바탕화면 ziggle.lnk (2026-11-05)
-- [IoT기능정의서 = CW_IoCare_제품_기능정의서](reference_iot_func_def.md) — 팀 내 호칭, 최신 v2.98_20261207, description은 타 문서 번호 참조 금지(풀어 쓰기) 구글시트 1w15PUJ…, 버전 자주 바뀜 (2026-11-09)
+- [IoT기능정의서 = CW_IoCare_제품_기능정의서](reference_iot_func_def.md) — 팀 내 호칭, 최신 v3.07_20261215, description은 타 문서 번호 참조 금지(풀어 쓰기) 구글시트 1w15PUJ…, 버전 자주 바뀜 (2026-11-09)
 - [2027 IoCare 1.0 이관 계획](project_iocare1_wp_migration.md) — 내 담당=정수기 IoT 9·비데 5(BAS37-A/B·38-A/B·BAS37-B 리퍼브, Wi-Fi&BLE 정책 이관) 14건, 청정기 제외, NFC 47건 이관 제외 확정(11/27), 위키 405837425 「IoCare 1.0 제품 (정수기,비데) IoCare+ 이관 계획 초안 (261210)」 v0.10 정리본(12/10 취소선 삭제·대만 정수기 1차 우선, 싱가포르 안①2차/안②1차 ~12/14 결정; 이전 v0.8 12/03, 14건·안A·B 2안·통합테스트 미진행·종료 공지·1.0 등록 차단 방안), 26/12 중순 착수·상반기 완료, QA v27.3~v27.5
 - [좌욕스파비데 사용량 리포트(제품제어)](project_spa_bidet_usage_report.md) — 12/07 시트 v0.06_261207 개발 전달용 정리(작업 중 탭 삭제·미결 6건 이관)·위키 v11 반영, 12/01 앱 설계 방향 정의 위키 426509921 생성, 공식 표기 '좌욕스파 비데', 11/12 기능정의서 v2.78 +1분 행 추가, 리포트 화면 X·제품제어만, Figma 섹션 22126:702 v4(축약 펼침·논점 패널 11/10), 엑셀 4셀 반영 완료, 개발·기획 답변 대기
 - [말련향 정수기 Jira 2810 정비](project_malaysia_wp_jira.md) — 하위문서 22건 담당 문효준, 알림·루틴·소모품은 대만 아이콘 프로 열 작성 후 복제 (2026-11-10)
@@ -84,9 +84,12 @@
 - [시트 취소선 = 제외 모델](feedback_sheet_strikethrough_removed.md) — 기획 시트에서 취소선+회색 행은 취소·제외 모델, 값만 말고 서식도 조회 (2026-11-25)
 - [Playwright MCP 설치](project_playwright_mcp.md) — Node v26.14.0 + playwright MCP user 범위 등록 (2026-12-01), IMS는 재허락 전 사용 금지
 - [IoT SDK·Tuya SDK 위키 위치](reference_iot_sdk.md) — 자사 SDK 스페이스 CWIOTDSK(2024 정체), Tuya 구조 248718079, 프로토콜 표준화 405833376, SDK 문서 MCP 인증 필요 (2026-12-04)
+- [대만향 비데 IoT 기능정의서 v1.0 회신](project_taiwan_bidet_funcdef.md) — 12/14 한임경님+참조13명 발송 완료, IoT기획팀 작성칸 노란 배경 표시
 - [대만향 비데 타임존 정책](project_taiwan_bidet_timezone.md) — BLE 비데 Asia/Seoul 고정 → 대만 1시간 오차, Jira 3340·3341 팀 내 검토 코멘트(12/07), 타팀 전달은 확정 후
 - [메일 초안·발송 구분](feedback_mail_draft_vs_sent.md) — 본인 From 메일도 초안일 수 있음, in:sent로 확인 후 '회신 완료' 표기 (12/08 오류)
 - [사용설명서 이미지 언어 = 매뉴얼 언어](feedback_manual_language.md) — 앱 지원 언어 아닌 매뉴얼 언어 기준, 말련 아이콘 프로는 영어만 (12/09 정정)
 - [아이콘 프로 사용설명서 IoT 회신](project_iconpro_manual_iot.md) — 12/09 말련·태국 회신 발송, 태국어 이미지 문구 태국법인 문성민님 확인 대기(Jira 3515), 요청 오면 재대응
 - [아이콘 프로 태국어 앱 문구 확정본](project_iconpro_thai_app_strings.md) — 12/11 태국법인 확정 9건(등록 제품 없음 문구만 끝에 ไว้ 추가), 앱 태국어 번역 시 그대로 적용
 - [사진정리 아이폰 앱](project_photocull_app.md) — 기준(말로)대로 사진첩 정리, 기기 안 판단·즉시 삭제, Downloads\PhotoCull, Mac 빌드 필요·미시험 (2026-12-09)
+- [받은 엑셀 수정은 Excel COM](feedback_openpyxl_richtext.md) — openpyxl은 부분 서식 지우거나(기본) Excel에서 안 열리는 파일(rich_text=True) 생성, PowerShell COM으로 편집 (12/14)
+- [전장개발팀 Jira 계정 없음](feedback_jeonjang_no_jira.md) — 이남규님 등 Living전장개발팀 요청은 메일/메신저로, Jira는 멘션 없이 기록만 (12/15)
