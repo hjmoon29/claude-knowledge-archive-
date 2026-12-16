@@ -3,7 +3,7 @@ name: Claude 멀티 PC 사용량 공유 저장소 Doc
 description: Mac·Windows 등 여러 PC의 Claude Code 일일 사용량을 하나의 Claude Doc에 모아 교차 집계하는 시스템 (2026-10-08)
 type: project
 originSessionId: 8ce9232a-cdfb-4b01-be53-d8aee2ebf4cb
-modified: 2026-12-09T23:02:25.989Z
+modified: 2026-12-15T23:04:26.698Z
 ---
 # 설계
 
@@ -81,3 +81,4 @@ modified: 2026-12-09T23:02:25.989Z
 - 12/10 08:05: 12/09(전일 최종, 346,390→167,166,072 토큰, v1→v2)·12/10 usage·account 업로드, db_cache·Drive 갱신 (db_cache에 Mac 12/09 문서도 추가). 도구: db_query(where date>=)로 버전 확인 → db_write set(ifVersion)
 - 12/14 08:30: 12/10(전일 최종, 449,794→29,519,323 토큰, v1→v2)·12/14 usage·account 업로드 (12/11~13은 사용 없음), db_cache·Drive 갱신
 - 12/15 08:10: 12/14(전일 최종, 630,825→64,698,767 토큰, v1→v2)·12/15 usage·account 업로드, db_cache·Drive 갱신
+- 12/16 08:05: 12/15(전일 최종, 58,284,652→135,065,726 토큰, v2→v3)·12/16 usage·account 업로드. 주의: Mac 세션이 Drive의 Windows 16:30 파일을 먼저 DB에 올려 버전이 바뀌어 있었음(409) → 재조회 후 ifVersion 갱신. db_cache에 Mac 12/15·16 DB 최종값 반영
