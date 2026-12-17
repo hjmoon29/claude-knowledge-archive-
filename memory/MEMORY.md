@@ -52,10 +52,10 @@
 - [예약 작업 창 숨김](project_scheduled_tasks_hidden.md) — Claude* 작업 8개 run_hidden.vbs(wscript)로 실행, 백업 scripts\task_backup_20261104 (2026-11-04)
 - [일일 업무메모 참고](feedback_daily_work_memo.md) — ~/Downloads/yymmdd_업무내용.txt(CP949)도 업무 답변 소스, 상단 계정·비번·카드정보는 절대 인용 금지 (2026-10-28)
 - [Ziggle 마우스 지글러](project_ziggle.md) — 트레이 On/Off 화면보호기 방지, PowerShell+vbs(exe는 보안 삭제), 바탕화면 ziggle.lnk (2026-11-05)
-- [IoT기능정의서 = CW_IoCare_제품_기능정의서](reference_iot_func_def.md) — 팀 내 호칭, 최신 v3.07_20261215, description은 타 문서 번호 참조 금지(풀어 쓰기) 구글시트 1w15PUJ…, 버전 자주 바뀜 (2026-11-09)
+- [IoT기능정의서 = CW_IoCare_제품_기능정의서](reference_iot_func_def.md) — 팀 내 호칭, 최신 v3.08_20261216(태국향 아이콘 프로 열 추가), description은 타 문서 번호 참조 금지(풀어 쓰기) 구글시트 1w15PUJ…, 버전 자주 바뀜 (2026-11-09)
 - [2027 IoCare 1.0 이관 계획](project_iocare1_wp_migration.md) — 내 담당=정수기 IoT 9·비데 5(BAS37-A/B·38-A/B·BAS37-B 리퍼브, Wi-Fi&BLE 정책 이관) 14건, 청정기 제외, NFC 47건 이관 제외 확정(11/27), 위키 405837425 「IoCare 1.0 제품 (정수기,비데) IoCare+ 이관 계획 초안 (261210)」 v0.10 정리본(12/10 취소선 삭제·대만 정수기 1차 우선, 싱가포르 안①2차/안②1차 ~12/14 결정; 이전 v0.8 12/03, 14건·안A·B 2안·통합테스트 미진행·종료 공지·1.0 등록 차단 방안), 26/12 중순 착수·상반기 완료, QA v27.3~v27.5
 - [좌욕스파비데 사용량 리포트(제품제어)](project_spa_bidet_usage_report.md) — 12/15 앱설계 v1.00 최종본(취소선·파란색 정리)·Figma v1.18·좌욕 온도 3단 반영·홈 v1.39 좌욕스파 전용 카드 삭제, 12/07 시트 v0.06_261207 개발 전달용 정리(작업 중 탭 삭제·미결 6건 이관)·위키 v11 반영, 12/01 앱 설계 방향 정의 위키 426509921 생성, 공식 표기 '좌욕스파 비데', 11/12 기능정의서 v2.78 +1분 행 추가, 리포트 화면 X·제품제어만, Figma 섹션 22126:702 v4(축약 펼침·논점 패널 11/10), 엑셀 4셀 반영 완료, 개발·기획 답변 대기
-- [말련향 정수기 Jira 2810 정비](project_malaysia_wp_jira.md) — 하위문서 22건 담당 문효준, 알림·루틴·소모품은 대만 아이콘 프로 열 작성 후 복제 (2026-11-10, 출처 불명), 12/15 인증용 앱 필요(IoT프레임워크개발팀 경유 전달)
+- [말련향 정수기 Jira 2810 정비](project_malaysia_wp_jira.md) — 하위문서 22건 담당 문효준, 12/16 알림 v1.53·자동화 V1.21·소모품 v2.25에 말련 아이콘 프로 열 초안(인도향 복제)·Jira 2926·2927·2929 코멘트 완료, 12/15 인증용 앱 필요(IoT프레임워크개발팀 경유 전달)
 - [본사 IoT 업무 주관부서·담당자 (말련향, Drive 구글문서)](project_malaysia_rnr_doc.md) — Drive 구글 문서(19DqANPl…)가 원본, Docs API로 수정, 12/04 _261204 법인 메일 발송 준비(참조 IoT개발실 11명)
 - [말련향 ERP 담당자 문의 (정태승님)](project_malaysia_erp_inquiry.md) — 며칠 내 메신저/메일 문의 예정, 질문 5개·초안 Documents 저장 (2026-11-17 미발송)
 - [정의서 수정 시 백업·버전·이력](feedback_doc_version_backup.md) — 백업 폴더 복제→파일명 버전/일자→문서이력 기재 필수
@@ -93,8 +93,13 @@
 - [사진정리 아이폰 앱](project_photocull_app.md) — 기준(말로)대로 사진첩 정리, 기기 안 판단·즉시 삭제, Downloads\PhotoCull, Mac 빌드 필요·미시험 (2026-12-09)
 - [받은 엑셀 수정은 Excel COM](feedback_openpyxl_richtext.md) — openpyxl은 부분 서식 지우거나(기본) Excel에서 안 열리는 파일(rich_text=True) 생성, PowerShell COM으로 편집 (12/14)
 - [앱 표시 정책은 우리가 정함](feedback_living_product_role.md) — Living상품기획팀은 적정 횟수·시간 정보만, '확인 담당'·컨펌 표기 금지 (12/15)
+- [작업 안내 시 Jira 링크](feedback_jira_links_in_reports.md) — 답변에 Jira 번호 적으면 jira.coway.com/browse 링크 걸기 (12/17)
+- [업무봇 알림 예약 봇](project_reminders_bot.md) — 예정 알림 보기·추가·삭제·정기 알림 켜고 끄기, 대화창 알림 요청도 Claude_Remind 작업 말고 여기로 (12/17)
 - [12/16 10시 말련 정의 리마인드](project_reminder_20261216_malaysia.md) — 예약 작업 Claude_Remind_20261216 메일·메신저
 - [말련향은 대만향 기준 + 비고 안내](feedback_malaysia_follow_taiwan.md) — 모르면 대만 동일 제품 기준 적용, 비고·참고로 안내, 향지별 차이만 유념 (12/16)
 - [전장개발팀 Jira 계정 없음](feedback_jeonjang_no_jira.md) — 이남규님 등 Living전장개발팀 요청은 메일/메신저로, Jira는 멘션 없이 기록만 (12/15)
 - [아이콘 프로 인증용 앱 (말련·태국)](project_iconpro_cert_app.md) — 말련 3570(FE 3571)·태국 3572 담당 윤혜원님, IMS 세팅·검증 반영 완료, 전달은 메신저 X Jira 코멘트로 (12/16)
 - [IMS 소모품 신규 발급](reference_ims_supply_create.md) — 소모품 ID는 제품별 신규 발급 관례, 개발계 소모품 컨텐츠 추가 방법·주의점, 좌욕스파 비데 370~372 (12/16)
+- [좌욕스파 덕트 이미지 교체 대기](project_spa_bidet_duct_image_todo.md) — IMS 371·372 덕트 이미지가 더블케어2 사진, 다른 부품이라 교체 필요, 좌욕스파 이야기 나오면 상기 (12/16)
+- [위키 일정 수정 시 전체 일정표 동시 수정](feedback_wiki_schedule_sync.md) — 제품 위키 일정 바꾸면 공식 전체 제품 일정표 111055323도 항상 같이 (12/16)
+- [문서 작업 → Jira 코멘트](feedback_doc_work_jira_comment.md) — 작성·수정한 문서는 해당 하위문서 Jira에 작업 내역 코멘트, 밑줄은 백틱 (12/16)
