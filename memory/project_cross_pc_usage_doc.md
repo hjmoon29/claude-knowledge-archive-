@@ -3,7 +3,7 @@ name: Claude 멀티 PC 사용량 공유 저장소 Doc
 description: Mac·Windows 등 여러 PC의 Claude Code 일일 사용량을 하나의 Claude Doc에 모아 교차 집계하는 시스템 (2026-10-08)
 type: project
 originSessionId: 8ce9232a-cdfb-4b01-be53-d8aee2ebf4cb
-modified: 2026-12-15T23:04:26.698Z
+modified: 2026-12-17T23:19:07.784Z
 ---
 # 설계
 
@@ -83,3 +83,5 @@ modified: 2026-12-15T23:04:26.698Z
 - 12/15 08:10: 12/14(전일 최종, 630,825→64,698,767 토큰, v1→v2)·12/15 usage·account 업로드, db_cache·Drive 갱신
 - 12/16 08:05: 12/15(전일 최종, 58,284,652→135,065,726 토큰, v2→v3)·12/16 usage·account 업로드. 주의: Mac 세션이 Drive의 Windows 16:30 파일을 먼저 DB에 올려 버전이 바뀌어 있었음(409) → 재조회 후 ifVersion 갱신. db_cache에 Mac 12/15·16 DB 최종값 반영
 - 12/17 08:10: 12/16(전일 최종, 206,546→137,626,288 토큰, v1→v2)·12/17 usage·account 업로드(acct 12/16도 16:30 스냅샷 4건으로 v2), db_cache·Drive 갱신
+- 12/18 08:15: 12/17(전일 최종, 266,075→92,377,002 토큰, v1→v2)·12/18 usage·account 업로드, db_cache(Mac 12/17·18 포함)·Drive 갱신. db_cache 구조는 `usage/`·`account/` 두 폴더(PC별 폴더 아님)
+- 12/18 08:20: 요약 없던 세션 57건(11/24~12/18) summaries.json 추가(백업 .bak_20261218), 개인 질문 세션은 '개인 질문(주제)'로만 표기. DB는 12/17(v3)·12/18(v2)만 제목 반영, 11/24~12/16 DB 문서 제목은 아직 '(요약 전)'

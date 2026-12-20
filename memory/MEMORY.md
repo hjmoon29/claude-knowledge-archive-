@@ -45,7 +45,7 @@
 - [중국 ODM 판단 기준](feedback_china_odm_source.md) — KING CARE는 중국 매트리스 기획서(Figma 99_중국 ODM)만 기준, 국내 기획서 비교 금지
 - [숫자 전체 표기 선호](feedback_full_numbers.md) — 토큰 수치는 약어(12.1M) 대신 전체 값(12,147,244)으로
 - [시트 병합 셀 확인](feedback_sheet_merged_cells.md) — 소모품 정의서 빈칸은 병합일 수 있음, include_grid_data로 merges 확인
-- [IoT업무봇(Beta) (bot-hub)](project_work_bot.md) — 12/16 메신저 비밀번호 저장 탭 추가, 12/09 메일·메신저 확인 도구(bots/inbox) 추가, 11/26 통합테스트 TC 작성 봇(기능정의서·Figma→Drive TC 시트) 추가, 11/25 PC 시작 시 전부 새로 받아오기(IoTWorkBot_Startup, 8시대 예약 비활성)·문서이력→Jira 자동(doc_sync)·진행상황을 프로젝트 대응으로 통합, 11/12 프로젝트 대응 봇(메일·Jira·할일·파일) 추가, 11/11 앱 연결 QR·URL 등록 봇 추가, 11/04 회의록 작성봇(PC 음성인식→위키) 추가, 11/04 내 할 일 아침 결과 워드(docx) 저장으로 변경, 10/29 내 할 일 봇·Figma UX 기획봇 추가(3번째, 미검증 draw), 10/27 개명·팀 배포 zip·설치 포털 URL(artifact QCbZVKMQ), 구 봇 허브, Jira 하위문서·기획 사양 정리(wiki)·QA 대응(엑셀 메일·예약)·토큰 리포트·IoT IMS 조회(10/22), 코웨이 디자인 통합·창없는 실행(10/23), 미푸시
+- [IoT업무봇(Beta) (bot-hub)](project_work_bot.md) — 12/17 메신저 문의 대응 봇(msg-watch, 실시간 뜻 풀이·답변 초안·보내기·논의 정리) 추가, 12/16 메신저 비밀번호 저장 탭 추가, 12/09 메일·메신저 확인 도구(bots/inbox) 추가, 11/26 통합테스트 TC 작성 봇(기능정의서·Figma→Drive TC 시트) 추가, 11/25 PC 시작 시 전부 새로 받아오기(IoTWorkBot_Startup, 8시대 예약 비활성)·문서이력→Jira 자동(doc_sync)·진행상황을 프로젝트 대응으로 통합, 11/12 프로젝트 대응 봇(메일·Jira·할일·파일) 추가, 11/11 앱 연결 QR·URL 등록 봇 추가, 11/04 회의록 작성봇(PC 음성인식→위키) 추가, 11/04 내 할 일 아침 결과 워드(docx) 저장으로 변경, 10/29 내 할 일 봇·Figma UX 기획봇 추가(3번째, 미검증 draw), 10/27 개명·팀 배포 zip·설치 포털 URL(artifact QCbZVKMQ), 구 봇 허브, Jira 하위문서·기획 사양 정리(wiki)·QA 대응(엑셀 메일·예약)·토큰 리포트·IoT IMS 조회(10/22), 코웨이 디자인 통합·창없는 실행(10/23), 미푸시
 - [업무 봇 화면 주 사용](feedback_work_bot_primary.md) — 반복 업무는 대화창보다 업무 봇 화면에서, 대화창은 봇 수정·봇에 없는 일 (2026-10-26)
 - [Edge Claude 확장 연결](project_edge_claude_extension.md) — 크롬 차단→Edge 연결 성공, 네이버웍스 메신저 대화 읽기 실사용(말련향 사양정리 docx, 로그인 필요) (2026-10-28)
 - [직원 커뮤니케이션 봇(구 친밀도)](project_intimacy_bot.md) — 11/11 명칭 변경, 업무봇 '기타' 그룹, 직원↔직원 상호작용 순위·나만 보기(gitignore), 메신저 Playwright 로그인 대기 (2026-11-04)
@@ -66,7 +66,7 @@
 - [메신저 사적 대화 제외](feedback_messenger_private.md) — 메신저 요약·표시엔 업무 내용만, 사적 대화는 절대 X (애매하면 제외)
 - [로그인 창은 화면 가운데](feedback_login_window_center.md) — Playwright/Edge 로그인 창은 주 모니터 가운데 1200×860, 측면 X
 - [다국어번역 정산 작업](project_translation_settlement.md) — 번역 정산 공식 명칭, NECOA 외 전체 서비스 포함·월말, 업무봇 t38 (2026-11-11)
-- [매뉴얼 앱 다운로드 QR·URL 문서](reference_manual_qr_url_doc.md) — CW_IoCare_IoT서비스 소개페이지 URL정의서 v3.2 (1ljbt1jQ…), 'URL QR코드 리스트' 탭
+- [매뉴얼 앱 다운로드 QR·URL 문서](reference_manual_qr_url_doc.md) — CW_IoCare_IoT서비스 소개페이지 URL정의서 v3.6 (1ljbt1jQ…, 12/17 좌욕스파 BASH53-A 등록), 'URL QR코드 리스트' 탭
 - [IMS 2.0 운영 체크 위치](reference_ims_iocare2_setting.md) — IoCareApp 관리>제품 관리>기준 정보>행 수정(연필)에서 'IoCare 앱 2.0 운영' 체크, 좌욕스파 비데 3건 개발계 완료 (2026-12-01)
 - [IMS 호출 주의](feedback_ims_caution.md) — 11/10 IMS 서버 에러 연락으로 중단, 재허락 전 IMS 접근 금지·전수조회 금지
 - [RMCM02 알림 이동 화면](project_rmcm02_landing.md) — 알림 탭 랜딩 담당 최한나님, 리포트 1뎁스·수면센서 배너 일일 선택 (2026-11-13)
@@ -103,3 +103,6 @@
 - [좌욕스파 덕트 이미지 교체 대기](project_spa_bidet_duct_image_todo.md) — IMS 371·372 덕트 이미지가 더블케어2 사진, 다른 부품이라 교체 필요, 좌욕스파 이야기 나오면 상기 (12/16)
 - [위키 일정 수정 시 전체 일정표 동시 수정](feedback_wiki_schedule_sync.md) — 제품 위키 일정 바꾸면 공식 전체 제품 일정표 111055323도 항상 같이 (12/16)
 - [문서 작업 → Jira 코멘트](feedback_doc_work_jira_comment.md) — 작성·수정한 문서는 해당 하위문서 Jira에 작업 내역 코멘트, 밑줄은 백틱 (12/16)
+- [좌욕스파 비데 개발 문의 대응](project_spa_bidet_dev_qa.md) — IoT플랫폼·서비스·앱개발팀 문의 답변 누적, 12/17 좌욕 지표 서버 집계(30분 합산·일 배치·과다 사용은 재착좌 후 판단) 표
+- [메신저 실시간 문의 대응 방식](feedback_messenger_live_qa.md) — 업무봇 '메신저 문의 대응'(bots/msg-watch, 12/17) 또는 scripts/messenger_watch로 실시간 감시→질문마다 뜻 풀이·답변 초안(보내기 가능)→그날 논의 쉬운 표·워드
+- [말련향 엘리트 빌트인 IoT 기능정의서](project_elite_builtin_my_funcdef.md) — 착수서용, 서정우님 회신 대기, 착수서 시트·대만 얼음미니 서식·CHP-1111N 열 위치 (12/18 준비)

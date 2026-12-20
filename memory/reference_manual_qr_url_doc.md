@@ -1,6 +1,6 @@
 ﻿---
 name: reference-manual-qr-url-doc
-description: "사용설명서 IoCare 앱 다운로드 QR·URL 관리 구글시트 = CW_IoCare_IoT서비스 소개페이지 URL정의서 (구 IoT고객앱 연결 가이드 URL정의서), 최신 v3.2_20261111"
+description: "사용설명서 IoCare 앱 다운로드 QR·URL 관리 구글시트 = CW_IoCare_IoT서비스 소개페이지 URL정의서 (구 IoT고객앱 연결 가이드 URL정의서), 최신 v3.6_20261217 (좌욕스파 비데 BASH53-A 추가)"
 metadata:
   node_type: memory
   type: reference
@@ -18,3 +18,4 @@ metadata:
 - 2026-11-11 말련향 정수기 2종 92·93행 추가(엘리트 빌트인 모델명 TBD → D·E·F 빈칸), 문서이력 v3.2 행에 이어 기재
 
 **How to apply:** 신규 제품(예: 좌욕 스파 비데) 매뉴얼 QR·URL 확인·추가 요청 시 이 시트의 'URL QR코드 리스트' 탭 참조. 버전 자주 바뀌니 Drive에서 이름으로 최신본 재검색.
+- 2026-12-17 Ver.3.6_20261217: 좌욕스파 비데 BASH53-A 96행(순서 92) 추가(색상 3종 공용 1행·1QR, QR 1pKcAaBW…), 문서이력 33행 v3.6, Jira [IOCARERENEW2023-3027](제품 기본 정보) 코멘트. 업무봇 qr-url 모듈(preview/apply)을 직접 호출해 처리
