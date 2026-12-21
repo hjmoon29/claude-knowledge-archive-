@@ -101,8 +101,9 @@
 - [아이콘 프로 인증용 앱 (말련·태국)](project_iconpro_cert_app.md) — 말련 3570(FE 3571)·태국 3572 담당 윤혜원님, IMS 세팅·검증 반영 완료, 전달은 메신저 X Jira 코멘트로 (12/16)
 - [IMS 소모품 신규 발급](reference_ims_supply_create.md) — 소모품 ID는 제품별 신규 발급 관례, 개발계 소모품 컨텐츠 추가 방법·주의점, 좌욕스파 비데 370~372 (12/16)
 - [좌욕스파 덕트 이미지 교체 대기](project_spa_bidet_duct_image_todo.md) — IMS 371·372 덕트 이미지가 더블케어2 사진, 다른 부품이라 교체 필요, 좌욕스파 이야기 나오면 상기 (12/16)
+- [위키 본문에 편집 설명 문구 금지](feedback_wiki_no_meta_notes.md) — "옮김·합치고 접기" 같은 안내 문장 X, 경위는 문서 이력에만 (12/21)
 - [위키 일정 수정 시 전체 일정표 동시 수정](feedback_wiki_schedule_sync.md) — 제품 위키 일정 바꾸면 공식 전체 제품 일정표 111055323도 항상 같이 (12/16)
 - [문서 작업 → Jira 코멘트](feedback_doc_work_jira_comment.md) — 작성·수정한 문서는 해당 하위문서 Jira에 작업 내역 코멘트, 밑줄은 백틱 (12/16)
 - [좌욕스파 비데 개발 문의 대응](project_spa_bidet_dev_qa.md) — IoT플랫폼·서비스·앱개발팀 문의 답변 누적, 12/17 좌욕 지표 서버 집계(30분 합산·일 배치·과다 사용은 재착좌 후 판단) 표
 - [메신저 실시간 문의 대응 방식](feedback_messenger_live_qa.md) — 업무봇 '메신저 문의 대응'(bots/msg-watch, 12/17) 또는 scripts/messenger_watch로 실시간 감시→질문마다 뜻 풀이·답변 초안(보내기 가능)→그날 논의 쉬운 표·워드
-- [말련향 엘리트 빌트인 IoT 기능정의서](project_elite_builtin_my_funcdef.md) — 착수서용, 서정우님 회신 대기, 착수서 시트·대만 얼음미니 서식·CHP-1111N 열 위치 (12/18 준비)
+- [말련향 엘리트 빌트인 IoT 기능정의서](project_elite_builtin_my_funcdef.md) — 12/21 v0.2·착수서 6-1) IoT 서비스 기획 탭 추가·서정우님 회신 초안(미발송), 12/18 v0.1
