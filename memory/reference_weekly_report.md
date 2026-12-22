@@ -47,3 +47,8 @@ https://docs.google.com/document/d/1UGlRAW_ycZT_nqwPNpDdeBUoNoIIODbNTGE7ih5gd9Y/
 - 이번 주 색 규칙(사용자 지시): 빨간 배경(#F4CCCC) = 금주 업데이트, Claude 추가 = 파란 배경(#CFE2F3), 빨간 줄 개선 제안 = 빨간 줄 바로 아래 노란 배경(#FFFF00, 기존 #FFF2CC와 구분)
 - **담당자 칸에 문효준 이름이 있는 행만 수정**, 다른 직원 행은 절대 건드리지 않음 (12/15 사용자 지시)
 - 작업 스크립트: Documents\weekly_work\edit1215.py·edit_tw.py (문구 기준 위치 찾기 + requiredRevisionId). 작업 중 다른 사람이 문서를 고치면 위치가 바뀌니 반드시 다시 읽고 반영
+
+**(12/22) 주간보고 11nKrU2ztcaOtzdQSoCyAql7FfvXE6aJaeK9aEFTPY5s (파일명은 아직 26∕12∕15_정수기초안) 작업**
+- 색 규칙(사용자 12/22): 노란색 = 지난주 업데이트, 빨간색(#F4CCCC) = 다른 에이전트가 이번 주 추가, 내가 추가 = 파란 배경(#CFE2F3). 빨간색과 겹치는 내용은 추가 금지(다른 행에 있는 공통 내용도 포함), 없는 내용만 추가
+- 담당 = 담당자 칸에 문효준이 있는 행. 스크립트: Documents\weekly_work\edit1222.py (행 제목+기준 문구로 위치 찾기, 미리보기 후 --apply)
+- 이번 주 메신저 원문은 scripts\calendar_wallpaper\data\messenger_archive\날짜.jsonl 에서 grep 가능

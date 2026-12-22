@@ -56,12 +56,12 @@
 - [2027 IoCare 1.0 이관 계획](project_iocare1_wp_migration.md) — 내 담당=정수기 IoT 9·비데 5(BAS37-A/B·38-A/B·BAS37-B 리퍼브, Wi-Fi&BLE 정책 이관) 14건, 청정기 제외, NFC 47건 이관 제외 확정(11/27), 위키 405837425 「IoCare 1.0 제품 (정수기,비데) IoCare+ 이관 계획 초안 (261210)」 v0.10 정리본(12/10 취소선 삭제·대만 정수기 1차 우선, 싱가포르 안①2차/안②1차 ~12/14 결정; 이전 v0.8 12/03, 14건·안A·B 2안·통합테스트 미진행·종료 공지·1.0 등록 차단 방안), 26/12 중순 착수·상반기 완료, QA v27.3~v27.5
 - [좌욕스파비데 사용량 리포트(제품제어)](project_spa_bidet_usage_report.md) — 12/15 앱설계 v1.00 최종본(취소선·파란색 정리)·Figma v1.18·좌욕 온도 3단 반영·홈 v1.39 좌욕스파 전용 카드 삭제, 12/07 시트 v0.06_261207 개발 전달용 정리(작업 중 탭 삭제·미결 6건 이관)·위키 v11 반영, 12/01 앱 설계 방향 정의 위키 426509921 생성, 공식 표기 '좌욕스파 비데', 11/12 기능정의서 v2.78 +1분 행 추가, 리포트 화면 X·제품제어만, Figma 섹션 22126:702 v4(축약 펼침·논점 패널 11/10), 엑셀 4셀 반영 완료, 개발·기획 답변 대기
 - [말련향 정수기 Jira 2810 정비](project_malaysia_wp_jira.md) — 하위문서 22건 담당 문효준, 12/16 알림 v1.53·자동화 V1.21·소모품 v2.25에 말련 아이콘 프로 열 초안(인도향 복제)·Jira 2926·2927·2929 코멘트 완료, 12/15 인증용 앱 필요(IoT프레임워크개발팀 경유 전달)
-- [본사 IoT 업무 주관부서·담당자 (말련향, Drive 구글문서)](project_malaysia_rnr_doc.md) — Drive 구글 문서(19DqANPl…)가 원본, Docs API로 수정, 12/04 _261204 법인 메일 발송 준비(참조 IoT개발실 11명)
+- [본사 IoT 업무 주관부서·담당자 (말련향, Drive 구글문서)](project_malaysia_rnr_doc.md) — 12/21 김창준님 질의 회신·컨퍼런스콜 일정 제안 발송(정태승님 확정 대기), Drive 구글 문서(19DqANPl…)가 원본, Docs API로 수정, 12/04 _261204 법인 메일 발송 준비(참조 IoT개발실 11명)
 - [말련향 ERP 담당자 문의 (정태승님)](project_malaysia_erp_inquiry.md) — 며칠 내 메신저/메일 문의 예정, 질문 5개·초안 Documents 저장 (2026-11-17 미발송)
-- [정의서 수정 시 백업·버전·이력](feedback_doc_version_backup.md) — 백업 폴더 복제→파일명 버전/일자→문서이력 기재 필수
+- [정의서 수정 시 백업·버전·이력](feedback_doc_version_backup.md) — 백업 폴더 복제→파일명 버전/일자→문서이력 기재, Figma 기획서도 버전업 먼저+수정 이력 행 (12/21)
 - [기능정의서 옵션 줄바꿈 규칙](feedback_func_def_option_format.md) — 옵션값·옵션명은 값마다 줄바꿈(사내 규칙), 신규·미정의 값은 빨간 '미정'
 - [POP코드 = 자재코드 36진수](reference_pop_code_base36.md) — 문서 조회 대신 36진수 5자리 변환으로 계산 (114346→02G8A)
-- [캘린더 월페이퍼 자동 갱신](project_calendar_wallpaper.md) — 달력 4개월·제품 2열·팀 일정 8명(11/25), PC 시작 시 IoTWorkBot_Startup(08:15 Morning은 비활성) + IoTWorkBot_Wallpaper 평일 10·12·14·16시 수시 갱신,: 메신저·내 할 일·제품별 진행상황 갱신 후 월페이퍼 생성·적용 (2026-11-11)
+- [캘린더 월페이퍼 자동 갱신](project_calendar_wallpaper.md) — 자료 4가지(주간보고 최신·메신저 대화·메신저 휴가 상태·제품별 진행상황, 12/22 확정), PC 로그인 직후 + 평일 10·12·14·16시 갱신, 업무량 게이지 제거
 - [일정 취합 시 메신저 포함](feedback_schedule_sources.md) — 위키·메일 + 네이버웍스 대화 필수 확인, 출처 병기
 - [메신저 사적 대화 제외](feedback_messenger_private.md) — 메신저 요약·표시엔 업무 내용만, 사적 대화는 절대 X (애매하면 제외)
 - [로그인 창은 화면 가운데](feedback_login_window_center.md) — Playwright/Edge 로그인 창은 주 모니터 가운데 1200×860, 측면 X
@@ -106,4 +106,6 @@
 - [문서 작업 → Jira 코멘트](feedback_doc_work_jira_comment.md) — 작성·수정한 문서는 해당 하위문서 Jira에 작업 내역 코멘트, 밑줄은 백틱 (12/16)
 - [좌욕스파 비데 개발 문의 대응](project_spa_bidet_dev_qa.md) — IoT플랫폼·서비스·앱개발팀 문의 답변 누적, 12/17 좌욕 지표 서버 집계(30분 합산·일 배치·과다 사용은 재착좌 후 판단) 표
 - [메신저 실시간 문의 대응 방식](feedback_messenger_live_qa.md) — 업무봇 '메신저 문의 대응'(bots/msg-watch, 12/17) 또는 scripts/messenger_watch로 실시간 감시→질문마다 뜻 풀이·답변 초안(보내기 가능)→그날 논의 쉬운 표·워드
-- [말련향 엘리트 빌트인 IoT 기능정의서](project_elite_builtin_my_funcdef.md) — 12/21 v0.2·착수서 6-1) IoT 서비스 기획 탭 추가·서정우님 회신 초안(미발송), 12/18 v0.1
+- [말련향 엘리트 빌트인 IoT 기능정의서](project_elite_builtin_my_funcdef.md) — 12/21 작성·서정우님 메일 전달 완료, 회신 오면 대응 (6p 탭, 별도 파일 1oq-8aCG…)
+- [동의 팝업 체크박스 조치 (12/21)](project_consent_checkbox_20261221.md) — 제품등록 v1.28·홈 v1.41·설정 v1.13 수정+[동의] 비활성 표시(12/22), Jira IOCARERENEW2023-3608 생성, 남은 일: 공유용 반영→디자인·개발 요청
+- [디자인 UI 파일 글꼴 제약](reference_figma_ui_file_fonts.md) — 99_COWAY-IoCare-UI는 Noto Sans CJK KR이라 API 편집 불가, 수정 글자만 Noto Sans KR로 바꿔 편집(12/22 승인), Disable 시 라벨 재입력
