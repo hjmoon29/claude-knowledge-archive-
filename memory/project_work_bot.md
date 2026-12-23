@@ -259,3 +259,13 @@ metadata:
 - 2026-12-10: 사용자 결정 — 네이버웍스 공식 봇 승인 요청 안 함(포기). 대신 bots/works_send.py send_self(text): 업무봇 메신저 프로필(~/.playwright-works-profile, 화면 밖 창)로 '나와의 대화'(li.item_chat data-key 93346586, 이름 '문효준 님[IoT기획팀' 폴백)에 #message-input(contenteditable) insert_text+Shift+Enter 줄바꿈+Enter 전송, 로그인 풀리면 works_login.try_login 자동, 브라우저 사용 중이면 45초×4 재시도. 회의록 완료 시 메일 + 메신저(나와의 대화) 둘 다 발송(config messenger_self=false로 끔). 종합 시험 메일·메신저 발송 확인
 
 - 12/16 직원 커뮤니케이션 봇에 **메신저 비밀번호** 탭(pw_save) 추가: works_pw_dialog.ps1 창(가운데·TopMost, 두 번 입력)에서 DPAPI 저장(~/.config/work-bot/works_pw.dpapi) → 화면 밖 창으로 새 비번 로그인 확인. 비번은 화면 입력칸으로 받지 않음(runs 기록·Drive 동기화 방지). 백업 adapter.py/bot.json .bak_20261216_pw. scripts/scheduled_msg/send_to.py에 --visible(창 보이기+수동 로그인 10분 대기) 추가
+
+**(12/22) 내 할 일 설명 간략화 (사용자 요청 "설명이 너무 길다")**
+- tasks.json 에 `brief`(60자 이내 한 줄)·`how_brief`(20자 이내) 추가. 목록·워드·메일·시작 팝업은 짧은 것만, 긴 detail/how/quote/변경 이력은 화면 [자세히]에서만.
+- 봇 지시문: "(기존 내용 유지) + …" 덧붙이기 금지, 갱신 때 현재 상태로 짧게 다시 쓰기.
+- 대화창에서 할 일을 직접 넣을 때도 brief·how_brief 를 함께 넣을 것 (없으면 detail 첫 줄 70자로 표시됨).
+
+**(12/23) 내 할 일 워드 자동 저장 중단 (사용자 요청)**
+- `[IoT업무봇] 내 할 일_yymmdd.docx` 는 더 이상 자동 생성하지 않음. 할 일 찾기·화면 목록은 그대로. 다시 켜지 말 것.
+- my_tasks.run doc 기본 False, morning.py·morning_routine.py doc=False, bot.json '워드로 저장' 기본 꺼짐. 화면의 '워드로 저장·열기' 버튼(수동)만 남김. 백업 *.bak_20261223_nodocx, 미커밋
+- 12월 생성분 16개(261201~261223)는 휴지통으로 이동. 11월분은 유지
