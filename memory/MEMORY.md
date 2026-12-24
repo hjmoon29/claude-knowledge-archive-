@@ -26,7 +26,7 @@
 - [Claude Knowledge Archive 3중 백업](project_knowledge_archive.md) — G:/내 드라이브/claude-archive + GitHub hjmoon29/claude-knowledge-archive- 자동 sync (2026-09-07)
 - [지식 백업 전략 3중 조합 선호](feedback_backup_strategy.md) — 로컬Git+Drive+GitHub 조합, 토큰 자동 sanitize 필수 원칙
 - [부부젤라 (Vuvuzela) 웹앱](project_daily_focus_app.md) — 부부 전용 D-Day·할일·기념일·가계부·기분 통합 PWA, GNB 5탭, 라이트 테마, GitHub Pages 배포 (hjmoon29/vuvuzela, 2026-09-18 리네임)
-- [쇠질모드 (Exercise) 웹앱](project_swijil_mode_app.md) — 운동용 미니멀 시계+스톱워치 PWA, 블랙&화이트, 세로/가로 별도 레이아웃, Wake Lock, hjmoon29/exercise
+- [Iron Mode (구 쇠질모드, Exercise) 웹앱](project_swijil_mode_app.md) — 12/24 v41 음성 메모·스톱워치 유지 배포, 운동용 미니멀 시계+스톱워치 PWA, 블랙&화이트, 세로/가로 별도 레이아웃, Wake Lock, hjmoon29/exercise
 - [PC 교체 대비 스케줄 이관 계획](project_pc_migration_plan.md) — 스케줄 로컬 이관 완료(09-21). 10-28 이사 키트 제작(scripts\migration, export는 직접 실행)
 - [Python 3.12 로컬 설치](project_python_install.md) — Python 3.12.10 + openpyxl/pandas/requests/Pillow/xlsxwriter 설치 완료. xlsx·API·데이터 분석에 활용 가능 (2026-09-17)
 - [코웨이 Claude Code 구독 전환 완료](project_claude_code_subscription.md) — AWS Bedrock PoC 조기 종료 → Anthropic 정액 구독 전환 완료, 담당 IT서비스개발팀 유주연 (2026-10-01)
@@ -53,7 +53,7 @@
 - [일일 업무메모 참고](feedback_daily_work_memo.md) — ~/Downloads/yymmdd_업무내용.txt(CP949)도 업무 답변 소스, 상단 계정·비번·카드정보는 절대 인용 금지 (2026-10-28)
 - [Ziggle 마우스 지글러](project_ziggle.md) — 트레이 On/Off 화면보호기 방지, PowerShell+vbs(exe는 보안 삭제), 바탕화면 ziggle.lnk (2026-11-05)
 - [IoT기능정의서 = CW_IoCare_제품_기능정의서](reference_iot_func_def.md) — 팀 내 호칭, 최신 v3.08_20261216(태국향 아이콘 프로 열 추가), description은 타 문서 번호 참조 금지(풀어 쓰기) 구글시트 1w15PUJ…, 버전 자주 바뀜 (2026-11-09)
-- [2027 IoCare 1.0 이관 계획](project_iocare1_wp_migration.md) — 내 담당=정수기 IoT 9·비데 5(BAS37-A/B·38-A/B·BAS37-B 리퍼브, Wi-Fi&BLE 정책 이관) 14건, 청정기 제외, NFC 47건 이관 제외 확정(11/27), 위키 405837425 「IoCare 1.0 제품 (정수기,비데) IoCare+ 이관 계획 초안 (261210)」 v0.10 정리본(12/10 취소선 삭제·대만 정수기 1차 우선, 싱가포르 안①2차/안②1차 ~12/14 결정; 이전 v0.8 12/03, 14건·안A·B 2안·통합테스트 미진행·종료 공지·1.0 등록 차단 방안), 26/12 중순 착수·상반기 완료, QA v27.3~v27.5
+- [2027 IoCare 1.0 이관 계획](project_iocare1_wp_migration.md) — 내 담당=정수기 IoT 9·비데 5(BAS37-A/B·38-A/B·BAS37-B 리퍼브, Wi-Fi&BLE 정책 이관) 14건, 청정기 제외, NFC 47건 이관 제외 확정(11/27), 위키 405837425 「IoCare 1.0 제품 (정수기,비데) IoCare+ 이관 계획 초안 (261224)」 v0.12, 12/24 검토 반영·대만 신제품 출시일(27/6 vs 전체 일정 27/4M·5M) 사용자 확인 중(12/10 취소선 삭제·대만 정수기 1차 우선, 싱가포르 안①2차/안②1차 ~12/14 결정; 이전 v0.8 12/03, 14건·안A·B 2안·통합테스트 미진행·종료 공지·1.0 등록 차단 방안), 26/12 중순 착수·상반기 완료, QA v27.3~v27.5
 - [좌욕스파비데 사용량 리포트(제품제어)](project_spa_bidet_usage_report.md) — 12/15 앱설계 v1.00 최종본(취소선·파란색 정리)·Figma v1.18·좌욕 온도 3단 반영·홈 v1.39 좌욕스파 전용 카드 삭제, 12/07 시트 v0.06_261207 개발 전달용 정리(작업 중 탭 삭제·미결 6건 이관)·위키 v11 반영, 12/01 앱 설계 방향 정의 위키 426509921 생성, 공식 표기 '좌욕스파 비데', 11/12 기능정의서 v2.78 +1분 행 추가, 리포트 화면 X·제품제어만, Figma 섹션 22126:702 v4(축약 펼침·논점 패널 11/10), 엑셀 4셀 반영 완료, 개발·기획 답변 대기
 - [말련향 정수기 Jira 2810 정비](project_malaysia_wp_jira.md) — 하위문서 22건 담당 문효준, 12/16 알림 v1.53·자동화 V1.21·소모품 v2.25에 말련 아이콘 프로 열 초안(인도향 복제)·Jira 2926·2927·2929 코멘트 완료, 12/15 인증용 앱 필요(IoT프레임워크개발팀 경유 전달)
 - [본사 IoT 업무 주관부서·담당자 (말련향, Drive 구글문서)](project_malaysia_rnr_doc.md) — 12/23 컨퍼런스콜 1/6(수) 16시 회신 발송, 초대·안건은 법인 몫(우리 팀 주관 모양새 경계), 초대 수신 대기, Drive 구글 문서(19DqANPl…)가 원본, Docs API로 수정, 12/04 _261204 법인 메일 발송 준비(참조 IoT개발실 11명)
@@ -72,7 +72,7 @@
 - [RMCM02 알림 이동 화면](project_rmcm02_landing.md) — 알림 탭 랜딩 담당 최한나님, 리포트 1뎁스·수면센서 배너 일일 선택 (2026-11-13)
 - [다음 주 할 일 (11/16~)](project_pending_next_week_20261116.md) — 비데 계정별 리포트는 11/16 홍민재님 확인으로 해결(mbrSeq별), RMCM02 후속 남음, 다음 주 첫 대화에서 상기 (11/13 보류)
 - [IoCare+ 웹 프로토타입 복사본](project_iocare_plus_proto.md) — 고도화 실험용 PWA, projects/iocare-plus-proto, v1 기능·v2 디자인 커밋 (2026-11-13)
-- [사용자 담당 제품](user_product_ownership.md) — 말련향 정수기 주담당, 태국향은 최린아님 정·본인 부, 대만향 더매너 비데 플러스·더블케어 비데(Jira 3340·3341, 11/25), 좌욕스파 비데, 1.0 이관(정수기 IoT·비데) (11/18)
+- [사용자 담당 제품](user_product_ownership.md) — **12/23~ Living(비데)은 본인 단독 + 오종하 팀장님 컨펌·보고(최린아님 공동 X, 단 1.0 이관은 같이)**, 말련향 정수기 주담당, 태국향은 최린아님 정·본인 부, 대만향 더매너 비데 플러스·더블케어 비데(Jira 3340·3341, 11/25), 좌욕스파 비데, 1.0 이관(정수기 IoT·비데) (11/18)
 - [결과물은 워드(docx)로](feedback_output_word.md) — 초안·정리 문서는 md 말고 docx로 Downloads에 저장 (2026-12-14)
 - [작업 결과물은 다운로드 폴더](feedback_save_to_downloads.md) — 산출물 파일은 모두 C:\Users\20020911\Downloads에 저장 (2026-11-18)
 - [IoT 기능 예시앱 5종](project_iot_example_apps.md) — Downloads\IoT_예시앱 작성 완료·검증 전, 11/20 이어서 브라우저 확인 (2026-11-19 중단)
@@ -98,7 +98,7 @@
 - [12/16 10시 말련 정의 리마인드](project_reminder_20261216_malaysia.md) — 예약 작업 Claude_Remind_20261216 메일·메신저
 - [말련향은 대만향 기준 + 비고 안내](feedback_malaysia_follow_taiwan.md) — 모르면 대만 동일 제품 기준 적용, 비고·참고로 안내, 향지별 차이만 유념 (12/16)
 - [전장개발팀 Jira 계정 없음](feedback_jeonjang_no_jira.md) — 이남규님 등 Living전장개발팀 요청은 메일/메신저로, Jira는 멘션 없이 기록만 (12/15)
-- [아이콘 프로 인증용 앱 (말련·태국)](project_iconpro_cert_app.md) — 말련 3570(FE 3571)·태국 3572 담당 윤혜원님, IMS 세팅·검증 반영 완료, 전달은 메신저 X Jira 코멘트로 (12/16)
+- [아이콘 프로 인증용 앱 (말련·태국)](project_iconpro_cert_app.md) — 말련 3570(FE 3571)·태국 3572 담당 윤혜원님, IMS 세팅·검증 반영 완료, 전달은 메신저 X Jira 코멘트로 (12/16), LPP 시료는 말련향→대만향 펌웨어로 변경, 연구소→IoT프레임워크개발팀→프론트엔드개발팀 이관 예정 (12/23)
 - [IMS 소모품 신규 발급](reference_ims_supply_create.md) — 소모품 ID는 제품별 신규 발급 관례, 개발계 소모품 컨텐츠 추가 방법·주의점, 좌욕스파 비데 370~372 (12/16)
 - [좌욕스파 덕트 이미지 교체 대기](project_spa_bidet_duct_image_todo.md) — IMS 371·372 덕트 이미지가 더블케어2 사진, 다른 부품이라 교체 필요, 좌욕스파 이야기 나오면 상기 (12/16)
 - [위키 본문에 편집 설명 문구 금지](feedback_wiki_no_meta_notes.md) — "옮김·합치고 접기" 같은 안내 문장 X, 경위는 문서 이력에만 (12/21)
@@ -110,4 +110,6 @@
 - [동의 팝업 체크박스 조치 (12/21)](project_consent_checkbox_20261221.md) — UX·UI·공유용 반영 완료(12/22), Jira 3608 본문 개발팀용 재작성, 남은 일: IoT앱개발팀 개발 검토 요청
 - [디자인 UI 파일 글꼴 제약](reference_figma_ui_file_fonts.md) — 99_COWAY-IoCare-UI는 Noto Sans CJK KR이라 API 편집 불가, 수정 글자만 Noto Sans KR로 바꿔 편집(12/22 승인), Disable 시 라벨 재입력
 - [Node.js 삭제로 MCP 3개 끊김 (12/22)](project_node_removed_20261222.md) — gmail·figmaWrite·playwright 실패 원인, 12/22 winget 재설치 완료(또 사라지면 IT 문의), 메일은 lunch_status_mail OAuth로 우회
-- [2027 다국어 번역 구매요청](project_translation_purchase_2027.md) — PR261200194 12/23 결재상신 완료, 결재완료·계약 체결 확인 남음
+- [2027 다국어 번역 구매요청](project_translation_purchase_2027.md) — PR261200194 12/23 결재완료, 다음은 실행기안(안내 오면 작년 자료 보고 작성, 방법 정리됨)
+- [Privacy-i가 파일을 .pia로 변환](reference_privacy_i_pia.md) — 매주 수요일 11시대 검사, 세션 기록·Downloads 파일이 사라져 보이면 .pia부터 확인 (2026-12-24)
+- [말련·태국향 약관 법무검토 의뢰](project_terms_legal_review_my_th.md) — 12/24 최린아님 요청, 의뢰서 초안 Downloads 저장, 법무시스템 상신 전 (Jira 3145)
